@@ -4,20 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200658642-1902": {
-      "first_seen": 1776970289.6275895,
-      "posted": "2026-04-23",
-      "title": "Logistics Technician, Data Center Operations",
-      "job_id": "200658642-1902",
-      "url": "https://jobs.apple.com/en-us/details/200658642-1902/logistics-technician-data-center-operations?team=SFTWR"
-    },
-    "200650142-0836": {
-      "first_seen": 1776971495.410955,
-      "posted": "2026-04-23",
-      "title": "Computational Linguist, Proactive",
-      "job_id": "200650142-0836",
-      "url": "https://jobs.apple.com/en-us/details/200650142-0836/computational-linguist-proactive?team=SFTWR"
-    },
     "200652502-0836": {
       "first_seen": 1776972090.2290215,
       "posted": "2026-04-23",
@@ -21003,6 +20989,20 @@
       "title": "Software & Tools Engineering Project Manager",
       "job_id": "200697096-0157",
       "url": "https://jobs.apple.com/en-us/details/200697096-0157/software-tools-engineering-project-manager?team=SFTWR"
+    },
+    "200697132-3760": {
+      "first_seen": 1796081511.8076832,
+      "posted": "2026-11-30",
+      "title": "Senior Software Development Engineer, Production Engineering - Tech Ops",
+      "job_id": "200697132-3760",
+      "url": "https://jobs.apple.com/en-us/details/200697132-3760/senior-software-development-engineer-production-engineering-tech-ops?team=SFTWR"
+    },
+    "200697132-3337": {
+      "first_seen": 1796081511.807689,
+      "posted": "2026-11-30",
+      "title": "Senior Software Development Engineer, Production Engineering - Tech Ops",
+      "job_id": "200697132-3337",
+      "url": "https://jobs.apple.com/en-us/details/200697132-3337/senior-software-development-engineer-production-engineering-tech-ops?team=SFTWR"
     }
   }
 }
