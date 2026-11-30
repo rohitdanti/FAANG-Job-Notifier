@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200659453-3401": {
-      "first_seen": 1776970289.6275864,
-      "posted": "2026-04-23",
-      "title": "Camera Software- Sr. Machine Learning Research Engineer",
-      "job_id": "200659453-3401",
-      "url": "https://jobs.apple.com/en-us/details/200659453-3401/camera-software-sr-machine-learning-research-engineer?team=SFTWR"
-    },
     "200658642-1902": {
       "first_seen": 1776970289.6275895,
       "posted": "2026-04-23",
@@ -21003,6 +20996,13 @@
       "title": "Senior Software Engineer, Enterprise Technology Services",
       "job_id": "200697071-3956",
       "url": "https://jobs.apple.com/en-us/details/200697071-3956/senior-software-engineer-enterprise-technology-services?team=SFTWR"
+    },
+    "200697096-0157": {
+      "first_seen": 1796065900.2163022,
+      "posted": "2026-11-30",
+      "title": "Software & Tools Engineering Project Manager",
+      "job_id": "200697096-0157",
+      "url": "https://jobs.apple.com/en-us/details/200697096-0157/software-tools-engineering-project-manager?team=SFTWR"
     }
   }
 }
