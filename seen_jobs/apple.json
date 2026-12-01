@@ -4,34 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200660014-0836": {
-      "first_seen": 1777064503.2583473,
-      "posted": "2026-04-24",
-      "title": "GPU Systems Software Engineer, Platform Architecture",
-      "job_id": "200660014-0836",
-      "url": "https://jobs.apple.com/en-us/details/200660014-0836/gpu-systems-software-engineer-platform-architecture?team=SFTWR"
-    },
-    "200659900-0836": {
-      "first_seen": 1777066891.3713892,
-      "posted": "2026-04-24",
-      "title": "Audio Quality Engineer, Audio & Media Technologies",
-      "job_id": "200659900-0836",
-      "url": "https://jobs.apple.com/en-us/details/200659900-0836/audio-quality-engineer-audio-media-technologies?team=SFTWR"
-    },
-    "200660044-3337": {
-      "first_seen": 1777069896.055235,
-      "posted": "2026-04-24",
-      "title": "Senior Software Engineer, Apple Services Engineering - Kubernetes",
-      "job_id": "200660044-3337",
-      "url": "https://jobs.apple.com/en-us/details/200660044-3337/senior-software-engineer-apple-services-engineering-kubernetes?team=SFTWR"
-    },
-    "200660028-0836": {
-      "first_seen": 1777070492.2007866,
-      "posted": "2026-04-24",
-      "title": "Software Engineer, Connected Audio, Sensing & Connectivity",
-      "job_id": "200660028-0836",
-      "url": "https://jobs.apple.com/en-us/details/200660028-0836/software-engineer-connected-audio-sensing-connectivity?team=SFTWR"
-    },
     "200659234-3956": {
       "first_seen": 1777070492.2007937,
       "posted": "2026-04-24",
@@ -21003,6 +20975,34 @@
       "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
       "job_id": "200695577-3337",
       "url": "https://jobs.apple.com/en-us/details/200695577-3337/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR"
+    },
+    "200697330-0157": {
+      "first_seen": 1796166704.8148468,
+      "posted": "2026-12-01",
+      "title": "Audience Product Marketing Manager: Small and Medium Businesses",
+      "job_id": "200697330-0157",
+      "url": "https://jobs.apple.com/en-us/details/200697330-0157/audience-product-marketing-manager-small-and-medium-businesses?team=SFTWR"
+    },
+    "200697330-0670": {
+      "first_seen": 1796166704.8148522,
+      "posted": "2026-12-01",
+      "title": "Audience Product Marketing Manager: Small and Medium Businesses",
+      "job_id": "200697330-0670",
+      "url": "https://jobs.apple.com/en-us/details/200697330-0670/audience-product-marketing-manager-small-and-medium-businesses?team=SFTWR"
+    },
+    "200697330-0836": {
+      "first_seen": 1796166704.8148541,
+      "posted": "2026-12-01",
+      "title": "Audience Product Marketing Manager: Small and Medium Businesses",
+      "job_id": "200697330-0836",
+      "url": "https://jobs.apple.com/en-us/details/200697330-0836/audience-product-marketing-manager-small-and-medium-businesses?team=SFTWR"
+    },
+    "200697330-2459": {
+      "first_seen": 1796166704.8148553,
+      "posted": "2026-12-01",
+      "title": "Audience Product Marketing Manager: Small and Medium Businesses",
+      "job_id": "200697330-2459",
+      "url": "https://jobs.apple.com/en-us/details/200697330-2459/audience-product-marketing-manager-small-and-medium-businesses?team=SFTWR"
     }
   }
 }
