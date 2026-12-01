@@ -4,27 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200645083-0836": {
-      "first_seen": 1776972693.3099542,
-      "posted": "2026-04-23",
-      "title": "Product Design Engineer (Wallet, Payment and Commerce)",
-      "job_id": "200645083-0836",
-      "url": "https://jobs.apple.com/en-us/details/200645083-0836/product-design-engineer-wallet-payment-and-commerce?team=SFTWR"
-    },
-    "200659505-3760": {
-      "first_seen": 1776977492.3054075,
-      "posted": "2026-04-23",
-      "title": "3D Game Artist - Platform Architecture",
-      "job_id": "200659505-3760",
-      "url": "https://jobs.apple.com/en-us/details/200659505-3760/3d-game-artist-platform-architecture?team=SFTWR"
-    },
-    "200659506-3760": {
-      "first_seen": 1776977492.3054118,
-      "posted": "2026-04-23",
-      "title": "3D Game Artist - Platform Architecture",
-      "job_id": "200659506-3760",
-      "url": "https://jobs.apple.com/en-us/details/200659506-3760/3d-game-artist-platform-architecture?team=SFTWR"
-    },
     "200659804-0157": {
       "first_seen": 1776978109.0214114,
       "posted": "2026-04-23",
@@ -21003,6 +20982,27 @@
       "title": "Core Services Media API Engineer - Apple Services Engineering",
       "job_id": "200696261-0836",
       "url": "https://jobs.apple.com/en-us/details/200696261-0836/core-services-media-api-engineer-apple-services-engineering?team=SFTWR"
+    },
+    "200695320-0836": {
+      "first_seen": 1796130108.4712043,
+      "posted": "2026-12-01",
+      "title": "Senior ML Engineer - Multi-Modal Agentic Engineering",
+      "job_id": "200695320-0836",
+      "url": "https://jobs.apple.com/en-us/details/200695320-0836/senior-ml-engineer-multi-modal-agentic-engineering?team=SFTWR"
+    },
+    "200695320-3337": {
+      "first_seen": 1796130108.4712088,
+      "posted": "2026-12-01",
+      "title": "Senior ML Engineer - Multi-Modal Agentic Engineering",
+      "job_id": "200695320-3337",
+      "url": "https://jobs.apple.com/en-us/details/200695320-3337/senior-ml-engineer-multi-modal-agentic-engineering?team=SFTWR"
+    },
+    "200697191-0836": {
+      "first_seen": 1796130108.4712107,
+      "posted": "2026-12-01",
+      "title": "Simulation Synthetic Data Engineer - Special Projects",
+      "job_id": "200697191-0836",
+      "url": "https://jobs.apple.com/en-us/details/200697191-0836/simulation-synthetic-data-engineer-special-projects?team=SFTWR"
     }
   }
 }
