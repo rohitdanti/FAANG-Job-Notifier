@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200658863-3956": {
-      "first_seen": 1777052489.4470189,
-      "posted": "2026-04-24",
-      "title": "Architect, Perimeter and Network Security, Enterprise Technology Services",
-      "job_id": "200658863-3956",
-      "url": "https://jobs.apple.com/en-us/details/200658863-3956/architect-perimeter-and-network-security-enterprise-technology-services?team=SFTWR"
-    },
     "200659830-3401": {
       "first_seen": 1777053700.974106,
       "posted": "2026-04-24",
@@ -21003,6 +20996,13 @@
       "title": "Staff Engineering Program Manager, Lead , Service Special Projects",
       "job_id": "200689539-0836",
       "url": "https://jobs.apple.com/en-us/details/200689539-0836/staff-engineering-program-manager-lead-service-special-projects?team=SFTWR"
+    },
+    "200691725-0157": {
+      "first_seen": 1796157238.0963917,
+      "posted": "2026-12-01",
+      "title": "Sr. Software Engineer, Enterprise Technology Services",
+      "job_id": "200691725-0157",
+      "url": "https://jobs.apple.com/en-us/details/200691725-0157/sr-software-engineer-enterprise-technology-services?team=SFTWR"
     }
   }
 }
