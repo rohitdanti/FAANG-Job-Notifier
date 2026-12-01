@@ -4,27 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200659408-0836": {
-      "first_seen": 1777035697.5431798,
-      "posted": "2026-04-24",
-      "title": "Image Quality Engineering Manager, Camera and Photos",
-      "job_id": "200659408-0836",
-      "url": "https://jobs.apple.com/en-us/details/200659408-0836/image-quality-engineering-manager-camera-and-photos?team=SFTWR"
-    },
-    "200659140-0836": {
-      "first_seen": 1777035697.5431843,
-      "posted": "2026-04-24",
-      "title": "Sr. Engineering Project Manager, Wallet & Payments",
-      "job_id": "200659140-0836",
-      "url": "https://jobs.apple.com/en-us/details/200659140-0836/sr-engineering-project-manager-wallet-payments?team=SFTWR"
-    },
-    "200659140-2459": {
-      "first_seen": 1777035697.5431864,
-      "posted": "2026-04-24",
-      "title": "Sr. Engineering Project Manager, Wallet & Payments",
-      "job_id": "200659140-2459",
-      "url": "https://jobs.apple.com/en-us/details/200659140-2459/sr-engineering-project-manager-wallet-payments?team=SFTWR"
-    },
     "200620738-0836": {
       "first_seen": 1777043493.9442053,
       "posted": "2026-04-24",
@@ -21003,6 +20982,27 @@
       "title": "Senior System Security Software Engineer, Platform Attestation",
       "job_id": "200695012-3337",
       "url": "https://jobs.apple.com/en-us/details/200695012-3337/senior-system-security-software-engineer-platform-attestation?team=SFTWR"
+    },
+    "200696244-0836": {
+      "first_seen": 1796151705.8233762,
+      "posted": "2026-12-01",
+      "title": "Senior Infrastructure SRE",
+      "job_id": "200696244-0836",
+      "url": "https://jobs.apple.com/en-us/details/200696244-0836/senior-infrastructure-sre?team=SFTWR"
+    },
+    "200697078-3337": {
+      "first_seen": 1796151705.823381,
+      "posted": "2026-12-01",
+      "title": "Database Systems SRE, ASE Coordination SRE",
+      "job_id": "200697078-3337",
+      "url": "https://jobs.apple.com/en-us/details/200697078-3337/database-systems-sre-ase-coordination-sre?team=SFTWR"
+    },
+    "200697165-0836": {
+      "first_seen": 1796151705.823383,
+      "posted": "2026-12-01",
+      "title": "Senior Global Pricing Strategy Lead - Services",
+      "job_id": "200697165-0836",
+      "url": "https://jobs.apple.com/en-us/details/200697165-0836/senior-global-pricing-strategy-lead-services?team=SFTWR"
     }
   }
 }
