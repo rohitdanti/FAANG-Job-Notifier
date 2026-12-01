@@ -4,34 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200620738-0836": {
-      "first_seen": 1777043493.9442053,
-      "posted": "2026-04-24",
-      "title": "Site Reliability Engineering Manager, Storage - Apple Services Engineering",
-      "job_id": "200620738-0836",
-      "url": "https://jobs.apple.com/en-us/details/200620738-0836/site-reliability-engineering-manager-storage-apple-services-engineering?team=SFTWR"
-    },
-    "200659093-0836": {
-      "first_seen": 1777047693.417267,
-      "posted": "2026-04-24",
-      "title": "Computer Vision Research Engineer - Apple Maps 3D Vision Team",
-      "job_id": "200659093-0836",
-      "url": "https://jobs.apple.com/en-us/details/200659093-0836/computer-vision-research-engineer-apple-maps-3d-vision-team?team=SFTWR"
-    },
-    "200659768-0836": {
-      "first_seen": 1777049494.4476476,
-      "posted": "2026-04-24",
-      "title": "Manager, Transit Product Management (Wallet, Payments and Commerce)",
-      "job_id": "200659768-0836",
-      "url": "https://jobs.apple.com/en-us/details/200659768-0836/manager-transit-product-management-wallet-payments-and-commerce?team=SFTWR"
-    },
-    "200658647-3956": {
-      "first_seen": 1777052489.4470143,
-      "posted": "2026-04-24",
-      "title": "Security Domain Expert, Perimeter and Network Security, Enterprise Technology Services",
-      "job_id": "200658647-3956",
-      "url": "https://jobs.apple.com/en-us/details/200658647-3956/security-domain-expert-perimeter-and-network-security-enterprise-technology-services?team=SFTWR"
-    },
     "200658863-3956": {
       "first_seen": 1777052489.4470189,
       "posted": "2026-04-24",
@@ -21003,6 +20975,34 @@
       "title": "Senior Global Pricing Strategy Lead - Services",
       "job_id": "200697165-0836",
       "url": "https://jobs.apple.com/en-us/details/200697165-0836/senior-global-pricing-strategy-lead-services?team=SFTWR"
+    },
+    "200697285-3956": {
+      "first_seen": 1796155330.3377612,
+      "posted": "2026-12-01",
+      "title": "Software Development Engineer, Vision Products Group",
+      "job_id": "200697285-3956",
+      "url": "https://jobs.apple.com/en-us/details/200697285-3956/software-development-engineer-vision-products-group?team=SFTWR"
+    },
+    "200697281-0365": {
+      "first_seen": 1796155330.3377655,
+      "posted": "2026-12-01",
+      "title": "Sr. Software Development Engineer, Vision Products Group",
+      "job_id": "200697281-0365",
+      "url": "https://jobs.apple.com/en-us/details/200697281-0365/sr-software-development-engineer-vision-products-group?team=SFTWR"
+    },
+    "200697281-3956": {
+      "first_seen": 1796155330.3377671,
+      "posted": "2026-12-01",
+      "title": "Sr. Software Development Engineer, Vision Products Group",
+      "job_id": "200697281-3956",
+      "url": "https://jobs.apple.com/en-us/details/200697281-3956/sr-software-development-engineer-vision-products-group?team=SFTWR"
+    },
+    "200689539-0836": {
+      "first_seen": 1796155330.337768,
+      "posted": "2026-12-01",
+      "title": "Staff Engineering Program Manager, Lead , Service Special Projects",
+      "job_id": "200689539-0836",
+      "url": "https://jobs.apple.com/en-us/details/200689539-0836/staff-engineering-program-manager-lead-service-special-projects?team=SFTWR"
     }
   }
 }
