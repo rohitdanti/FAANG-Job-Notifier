@@ -4,41 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200660041-3543": {
-      "first_seen": 1777294896.2284527,
-      "posted": "2026-04-27",
-      "title": "AirPods Software Engineer, Sensing & Connectivity",
-      "job_id": "200660041-3543",
-      "url": "https://jobs.apple.com/en-us/details/200660041-3543/airpods-software-engineer-sensing-connectivity?team=SFTWR"
-    },
-    "200660123-0836": {
-      "first_seen": 1777294896.2284572,
-      "posted": "2026-04-27",
-      "title": "Software Development Engineer, Proactive",
-      "job_id": "200660123-0836",
-      "url": "https://jobs.apple.com/en-us/details/200660123-0836/software-development-engineer-proactive?team=SFTWR"
-    },
-    "200654201-0836": {
-      "first_seen": 1777294896.2284591,
-      "posted": "2026-04-27",
-      "title": "Senior Engineering Manager",
-      "job_id": "200654201-0836",
-      "url": "https://jobs.apple.com/en-us/details/200654201-0836/senior-engineering-manager?team=SFTWR"
-    },
-    "200659878-0836": {
-      "first_seen": 1777294896.2284606,
-      "posted": "2026-04-27",
-      "title": "Software Development Engineer - Data",
-      "job_id": "200659878-0836",
-      "url": "https://jobs.apple.com/en-us/details/200659878-0836/software-development-engineer-data?team=SFTWR"
-    },
-    "200650445-0836": {
-      "first_seen": 1777294896.2284617,
-      "posted": "2026-04-27",
-      "title": "Sr Audio QA Engineer",
-      "job_id": "200650445-0836",
-      "url": "https://jobs.apple.com/en-us/details/200650445-0836/sr-audio-qa-engineer?team=SFTWR"
-    },
     "200660134-0836": {
       "first_seen": 1777308695.917082,
       "posted": "2026-04-27",
@@ -21003,6 +20968,41 @@
       "title": "Data Scientist - Software Engineering",
       "job_id": "200697459-0836",
       "url": "https://jobs.apple.com/en-us/details/200697459-0836/data-scientist-software-engineering?team=SFTWR"
+    },
+    "200697458-1435": {
+      "first_seen": 1796236324.090025,
+      "posted": "2026-12-02",
+      "title": "ML Engineer - Creator Studio",
+      "job_id": "200697458-1435",
+      "url": "https://jobs.apple.com/en-us/details/200697458-1435/ml-engineer-creator-studio?team=SFTWR"
+    },
+    "200697458-0836": {
+      "first_seen": 1796236324.0900304,
+      "posted": "2026-12-02",
+      "title": "ML Engineer - Creator Studio",
+      "job_id": "200697458-0836",
+      "url": "https://jobs.apple.com/en-us/details/200697458-0836/ml-engineer-creator-studio?team=SFTWR"
+    },
+    "200697458-2926": {
+      "first_seen": 1796236324.090032,
+      "posted": "2026-12-02",
+      "title": "ML Engineer - Creator Studio",
+      "job_id": "200697458-2926",
+      "url": "https://jobs.apple.com/en-us/details/200697458-2926/ml-engineer-creator-studio?team=SFTWR"
+    },
+    "200697458-3543": {
+      "first_seen": 1796236324.0900338,
+      "posted": "2026-12-02",
+      "title": "ML Engineer - Creator Studio",
+      "job_id": "200697458-3543",
+      "url": "https://jobs.apple.com/en-us/details/200697458-3543/ml-engineer-creator-studio?team=SFTWR"
+    },
+    "200697458-3337": {
+      "first_seen": 1796236324.0900354,
+      "posted": "2026-12-02",
+      "title": "ML Engineer - Creator Studio",
+      "job_id": "200697458-3337",
+      "url": "https://jobs.apple.com/en-us/details/200697458-3337/ml-engineer-creator-studio?team=SFTWR"
     }
   }
 }
