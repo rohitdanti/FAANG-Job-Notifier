@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200657844-3337": {
-      "first_seen": 1777309306.2211483,
-      "posted": "2026-04-27",
-      "title": "Machine Learning Scientist - Personalization Science, Apple Media Products",
-      "job_id": "200657844-3337",
-      "url": "https://jobs.apple.com/en-us/details/200657844-3337/machine-learning-scientist-personalization-science-apple-media-products?team=SFTWR"
-    },
     "200659965-0836": {
       "first_seen": 1777315298.3215716,
       "posted": "2026-04-27",
@@ -21003,6 +20996,13 @@
       "title": "Systems Software Engineer",
       "job_id": "200697244-0836",
       "url": "https://jobs.apple.com/en-us/details/200697244-0836/systems-software-engineer?team=SFTWR"
+    },
+    "200695214-3956": {
+      "first_seen": 1796246495.773135,
+      "posted": "2026-12-02",
+      "title": "Test Engineer, Custom Overlay Development and Station Bring-Up",
+      "job_id": "200695214-3956",
+      "url": "https://jobs.apple.com/en-us/details/200695214-3956/test-engineer-custom-overlay-development-and-station-bring-up?team=SFTWR"
     }
   }
 }
