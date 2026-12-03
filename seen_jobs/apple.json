@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200660417-3337": {
-      "first_seen": 1777400486.3189147,
-      "posted": "2026-04-28",
-      "title": "Senior Software Engineer in Test - Distributed Systems",
-      "job_id": "200660417-3337",
-      "url": "https://jobs.apple.com/en-us/details/200660417-3337/senior-software-engineer-in-test-distributed-systems?team=SFTWR"
-    },
     "200660512-3543": {
       "first_seen": 1777402293.440662,
       "posted": "2026-04-28",
@@ -21003,6 +20996,13 @@
       "title": "Sr Software Engineer, Siri User Experience Metrics and Data",
       "job_id": "200697273-0836",
       "url": "https://jobs.apple.com/en-us/details/200697273-0836/sr-software-engineer-siri-user-experience-metrics-and-data?team=SFTWR"
+    },
+    "200695935-3337": {
+      "first_seen": 1796328744.5394897,
+      "posted": "2026-12-03",
+      "title": "Machine Learning Engineer \u2014 Adaptive Power and Thermal Systems",
+      "job_id": "200695935-3337",
+      "url": "https://jobs.apple.com/en-us/details/200695935-3337/machine-learning-engineer-adaptive-power-and-thermal-systems?team=SFTWR"
     }
   }
 }
