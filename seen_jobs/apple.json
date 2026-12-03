@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200660356-3956": {
-      "first_seen": 1777330912.4448879,
-      "posted": "2026-04-27",
-      "title": "Senior Product Manager, Employee Experience & Productivity",
-      "job_id": "200660356-3956",
-      "url": "https://jobs.apple.com/en-us/details/200660356-3956/senior-product-manager-employee-experience-productivity?team=SFTWR"
-    },
     "200654885-0836": {
       "first_seen": 1777332097.3949873,
       "posted": "2026-04-27",
@@ -21003,6 +20996,13 @@
       "title": "ML Data Program Manager, MLO",
       "job_id": "200697564-0836",
       "url": "https://jobs.apple.com/en-us/details/200697564-0836/ml-data-program-manager-mlo?team=SFTWR"
+    },
+    "200697609-3956": {
+      "first_seen": 1796263907.2906783,
+      "posted": "2026-12-03",
+      "title": "Senior Manager, IS&T Support Experience - Employee Experience & Productivity",
+      "job_id": "200697609-3956",
+      "url": "https://jobs.apple.com/en-us/details/200697609-3956/senior-manager-is-t-support-experience-employee-experience-productivity?team=SFTWR"
     }
   }
 }
