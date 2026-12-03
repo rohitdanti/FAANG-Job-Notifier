@@ -4,34 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200648013-0836": {
-      "first_seen": 1777344694.0160482,
-      "posted": "2026-04-28",
-      "title": "Engineering Program Manager, Capacity Management, Apple Services Engineering",
-      "job_id": "200648013-0836",
-      "url": "https://jobs.apple.com/en-us/details/200648013-0836/engineering-program-manager-capacity-management-apple-services-engineering?team=SFTWR"
-    },
-    "200659241-3401": {
-      "first_seen": 1777381311.493144,
-      "posted": "2026-04-28",
-      "title": "Senior Software Engineer, watchOS Widgets & Live Activities - Watch Software",
-      "job_id": "200659241-3401",
-      "url": "https://jobs.apple.com/en-us/details/200659241-3401/senior-software-engineer-watchos-widgets-live-activities-watch-software?team=SFTWR"
-    },
-    "200659241-0365": {
-      "first_seen": 1777381311.493149,
-      "posted": "2026-04-28",
-      "title": "Senior Software Engineer, watchOS Widgets & Live Activities - Watch Software",
-      "job_id": "200659241-0365",
-      "url": "https://jobs.apple.com/en-us/details/200659241-0365/senior-software-engineer-watchos-widgets-live-activities-watch-software?team=SFTWR"
-    },
-    "200659471-3337": {
-      "first_seen": 1777390911.8509626,
-      "posted": "2026-04-28",
-      "title": "Senior / Staff Software Engineer, Apple Cloud AI Platform",
-      "job_id": "200659471-3337",
-      "url": "https://jobs.apple.com/en-us/details/200659471-3337/senior-staff-software-engineer-apple-cloud-ai-platform?team=SFTWR"
-    },
     "200659972-0836": {
       "first_seen": 1777391493.5393796,
       "posted": "2026-04-28",
@@ -21003,6 +20975,34 @@
       "title": "RealityKit OS Integration Platform Rendering Software Engineer, Vision Products Software",
       "job_id": "200697461-3956",
       "url": "https://jobs.apple.com/en-us/details/200697461-3956/realitykit-os-integration-platform-rendering-software-engineer-vision-products-software?team=SFTWR"
+    },
+    "200697522-3401": {
+      "first_seen": 1796317314.9794037,
+      "posted": "2026-12-03",
+      "title": "Senior Software Engineering Manager, Agent Platform & Services - Apple Cloud Data & Intelligence",
+      "job_id": "200697522-3401",
+      "url": "https://jobs.apple.com/en-us/details/200697522-3401/senior-software-engineering-manager-agent-platform-services-apple-cloud-data-intelligence?team=SFTWR"
+    },
+    "200697522-7136": {
+      "first_seen": 1796317314.9794092,
+      "posted": "2026-12-03",
+      "title": "Senior Software Engineering Manager, Agent Platform & Services - Apple Cloud Data & Intelligence",
+      "job_id": "200697522-7136",
+      "url": "https://jobs.apple.com/en-us/details/200697522-7136/senior-software-engineering-manager-agent-platform-services-apple-cloud-data-intelligence?team=SFTWR"
+    },
+    "200697585-0836": {
+      "first_seen": 1796317314.9794114,
+      "posted": "2026-12-03",
+      "title": "Core Data and Intelligence QA Engineering Manager",
+      "job_id": "200697585-0836",
+      "url": "https://jobs.apple.com/en-us/details/200697585-0836/core-data-and-intelligence-qa-engineering-manager?team=SFTWR"
+    },
+    "200697708-3337": {
+      "first_seen": 1796317314.979413,
+      "posted": "2026-12-03",
+      "title": "Software Engineer - Compute Networking",
+      "job_id": "200697708-3337",
+      "url": "https://jobs.apple.com/en-us/details/200697708-3337/software-engineer-compute-networking?team=SFTWR"
     }
   }
 }
