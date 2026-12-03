@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200660340-3760": {
-      "first_seen": 1777404100.0943608,
-      "posted": "2026-04-28",
-      "title": "Mgr, Engineering Program Management, AI Platforms & Infrastructure",
-      "job_id": "200660340-3760",
-      "url": "https://jobs.apple.com/en-us/details/200660340-3760/mgr-engineering-program-management-ai-platforms-infrastructure?team=SFTWR"
-    },
     "200658053-3956": {
       "first_seen": 1777405894.2526295,
       "posted": "2026-04-28",
@@ -21003,6 +20996,13 @@
       "title": "Video Machine Learning Engineer, Audio & Media Technologies",
       "job_id": "200653646-3543",
       "url": "https://jobs.apple.com/en-us/details/200653646-3543/video-machine-learning-engineer-audio-media-technologies?team=SFTWR"
+    },
+    "200697795-2605": {
+      "first_seen": 1796333510.4449558,
+      "posted": "2026-12-03",
+      "title": "Senior Software Engineer, Vision Products Software",
+      "job_id": "200697795-2605",
+      "url": "https://jobs.apple.com/en-us/details/200697795-2605/senior-software-engineer-vision-products-software?team=SFTWR"
     }
   }
 }
