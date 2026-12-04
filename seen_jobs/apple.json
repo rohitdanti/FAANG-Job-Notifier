@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661150-3543": {
-      "first_seen": 1777783086.7212994,
-      "posted": "2026-05-03",
-      "title": "40 Hours",
-      "job_id": "200661150-3543",
-      "url": "https://jobs.apple.com/en-us/details/200661150-3543/location-estimation-scientist-sensing-connectivity?team=SFTWR"
-    },
     "200661014-3337": {
       "first_seen": 1777783086.7213004,
       "posted": "2026-05-03",
@@ -21003,6 +20996,13 @@
       "title": "Senior Security Analyst - Apple Services Engineering",
       "job_id": "200697993-0836",
       "url": "https://jobs.apple.com/en-us/details/200697993-0836/senior-security-analyst-apple-services-engineering?team=SFTWR"
+    },
+    "200693446-1025": {
+      "first_seen": 1796425312.5342565,
+      "posted": "2026-12-04",
+      "title": "Network Circuit Provisioning Manager, Infrastructure Services",
+      "job_id": "200693446-1025",
+      "url": "https://jobs.apple.com/en-us/details/200693446-1025/network-circuit-provisioning-manager-infrastructure-services?team=SFTWR"
     }
   }
 }
