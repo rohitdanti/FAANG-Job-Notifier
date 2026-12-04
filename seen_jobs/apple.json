@@ -4,34 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200660577-0836": {
-      "first_seen": 1777407099.1135616,
-      "posted": "2026-04-28",
-      "title": "Software Engineer, Frameworks/UI, Sensing & Connectivity",
-      "job_id": "200660577-0836",
-      "url": "https://jobs.apple.com/en-us/details/200660577-0836/software-engineer-frameworks-ui-sensing-connectivity?team=SFTWR"
-    },
-    "200660576-3337": {
-      "first_seen": 1777408897.686098,
-      "posted": "2026-04-28",
-      "title": "Senior Software Engineer - Distributed Storage (Object Storage)",
-      "job_id": "200660576-3337",
-      "url": "https://jobs.apple.com/en-us/details/200660576-3337/senior-software-engineer-distributed-storage-object-storage?team=SFTWR"
-    },
-    "200652944-0670": {
-      "first_seen": 1777408897.6861024,
-      "posted": "2026-04-28",
-      "title": "IS&T Services AV & Broadcast Engineer, Employee Experience & Productivity",
-      "job_id": "200652944-0670",
-      "url": "https://jobs.apple.com/en-us/details/200652944-0670/is-t-services-av-broadcast-engineer-employee-experience-productivity?team=SFTWR"
-    },
-    "200660609-0670": {
-      "first_seen": 1777410106.8005688,
-      "posted": "2026-04-28",
-      "title": "Software Engineer, Employee Experience & Productivity",
-      "job_id": "200660609-0670",
-      "url": "https://jobs.apple.com/en-us/details/200660609-0670/software-engineer-employee-experience-productivity?team=SFTWR"
-    },
     "200659418-1902": {
       "first_seen": 1777410106.8005736,
       "posted": "2026-04-28",
@@ -21003,6 +20975,34 @@
       "title": "Senior Engineering Manager, GenAI Collaboration & Internal Platforms - Employee Experience & Productivity",
       "job_id": "200697838-3956",
       "url": "https://jobs.apple.com/en-us/details/200697838-3956/senior-engineering-manager-genai-collaboration-internal-platforms-employee-experience-productivity?team=SFTWR"
+    },
+    "200697834-0157": {
+      "first_seen": 1796350320.033934,
+      "posted": "2026-12-04",
+      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+      "job_id": "200697834-0157",
+      "url": "https://jobs.apple.com/en-us/details/200697834-0157/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR"
+    },
+    "200697834-0953": {
+      "first_seen": 1796350320.033941,
+      "posted": "2026-12-04",
+      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+      "job_id": "200697834-0953",
+      "url": "https://jobs.apple.com/en-us/details/200697834-0953/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR"
+    },
+    "200697834-0776": {
+      "first_seen": 1796350320.0339434,
+      "posted": "2026-12-04",
+      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+      "job_id": "200697834-0776",
+      "url": "https://jobs.apple.com/en-us/details/200697834-0776/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR"
+    },
+    "200697834-3337": {
+      "first_seen": 1796350320.0339448,
+      "posted": "2026-12-04",
+      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+      "job_id": "200697834-3337",
+      "url": "https://jobs.apple.com/en-us/details/200697834-3337/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR"
     }
   }
 }
