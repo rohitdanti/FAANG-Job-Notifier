@@ -4,41 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661139-3956": {
-      "first_seen": 1777783086.7212925,
-      "posted": "2026-05-03",
-      "title": "Software Quality Engineer, Vision Products Software",
-      "job_id": "200661139-3956",
-      "url": "https://jobs.apple.com/en-us/details/200661139-3956/software-quality-engineer-vision-products-software?team=SFTWR"
-    },
-    "200661188-0836": {
-      "first_seen": 1777783086.7212946,
-      "posted": "2026-05-03",
-      "title": "Engineering Program Manager, Capacity Management, Apple Services Engineering",
-      "job_id": "200661188-0836",
-      "url": "https://jobs.apple.com/en-us/details/200661188-0836/engineering-program-manager-capacity-management-apple-services-engineering?team=SFTWR"
-    },
-    "200661046-2926": {
-      "first_seen": 1777783086.7212958,
-      "posted": "2026-05-03",
-      "title": "Software Engineer - Visual Productivity",
-      "job_id": "200661046-2926",
-      "url": "https://jobs.apple.com/en-us/details/200661046-2926/software-engineer-visual-productivity?team=SFTWR"
-    },
-    "200661200-3577": {
-      "first_seen": 1777783086.7212973,
-      "posted": "2026-05-03",
-      "title": "Engineering Manager, App Store Data",
-      "job_id": "200661200-3577",
-      "url": "https://jobs.apple.com/en-us/details/200661200-3577/engineering-manager-app-store-data?team=SFTWR"
-    },
-    "200661205-3337": {
-      "first_seen": 1777783086.7212985,
-      "posted": "2026-05-03",
-      "title": "Privacy Engineer - App Store, Media Apps & Services",
-      "job_id": "200661205-3337",
-      "url": "https://jobs.apple.com/en-us/details/200661205-3337/privacy-engineer-app-store-media-apps-services?team=SFTWR"
-    },
     "200661150-3543": {
       "first_seen": 1777783086.7212994,
       "posted": "2026-05-03",
@@ -21003,6 +20968,41 @@
       "title": "Machine Learning and Computer Vision Engineer",
       "job_id": "200697592-0836",
       "url": "https://jobs.apple.com/en-us/details/200697592-0836/machine-learning-and-computer-vision-engineer?team=SFTWR"
+    },
+    "200697977-3577": {
+      "first_seen": 1796421702.9546928,
+      "posted": "2026-12-04",
+      "title": "Software Engineer, Apple Services Engineering",
+      "job_id": "200697977-3577",
+      "url": "https://jobs.apple.com/en-us/details/200697977-3577/software-engineer-apple-services-engineering?team=SFTWR"
+    },
+    "200697977-3337": {
+      "first_seen": 1796421702.9546998,
+      "posted": "2026-12-04",
+      "title": "Software Engineer, Apple Services Engineering",
+      "job_id": "200697977-3337",
+      "url": "https://jobs.apple.com/en-us/details/200697977-3337/software-engineer-apple-services-engineering?team=SFTWR"
+    },
+    "200697987-3577": {
+      "first_seen": 1796421702.9547024,
+      "posted": "2026-12-04",
+      "title": "Senior Software Engineer, Apple Services Engineering",
+      "job_id": "200697987-3577",
+      "url": "https://jobs.apple.com/en-us/details/200697987-3577/senior-software-engineer-apple-services-engineering?team=SFTWR"
+    },
+    "200697987-3337": {
+      "first_seen": 1796421702.9547038,
+      "posted": "2026-12-04",
+      "title": "Senior Software Engineer, Apple Services Engineering",
+      "job_id": "200697987-3337",
+      "url": "https://jobs.apple.com/en-us/details/200697987-3337/senior-software-engineer-apple-services-engineering?team=SFTWR"
+    },
+    "200697993-0836": {
+      "first_seen": 1796421702.9547055,
+      "posted": "2026-12-04",
+      "title": "Senior Security Analyst - Apple Services Engineering",
+      "job_id": "200697993-0836",
+      "url": "https://jobs.apple.com/en-us/details/200697993-0836/senior-security-analyst-apple-services-engineering?team=SFTWR"
     }
   }
 }
