@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200660335-3543": {
-      "first_seen": 1777406523.0831861,
-      "posted": "2026-04-28",
-      "title": "Video Codec Machine Learning Engineer, Audio & Media Technologies",
-      "job_id": "200660335-3543",
-      "url": "https://jobs.apple.com/en-us/details/200660335-3543/video-codec-machine-learning-engineer-audio-media-technologies?team=SFTWR"
-    },
     "200658072-3543": {
       "first_seen": 1777406523.0831904,
       "posted": "2026-04-28",
@@ -21003,6 +20996,13 @@
       "title": "Senior Agent Platform Engineer - Apple Ads",
       "job_id": "200697480-0836",
       "url": "https://jobs.apple.com/en-us/details/200697480-0836/senior-agent-platform-engineer-apple-ads?team=SFTWR"
+    },
+    "200697414-0157": {
+      "first_seen": 1796344898.3821108,
+      "posted": "2026-12-04",
+      "title": "DevOps Engineer, G&A Solutions Engineering (GSE)",
+      "job_id": "200697414-0157",
+      "url": "https://jobs.apple.com/en-us/details/200697414-0157/devops-engineer-g-a-solutions-engineering-gse?team=SFTWR"
     }
   }
 }
