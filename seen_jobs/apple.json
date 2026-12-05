@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200660708-0836": {
-      "first_seen": 1777783086.7213025,
-      "posted": "2026-05-03",
-      "title": "Software Development Engineer - Data, MLO",
-      "job_id": "200660708-0836",
-      "url": "https://jobs.apple.com/en-us/details/200660708-0836/software-development-engineer-data-mlo?team=SFTWR"
-    },
     "200660946-0836": {
       "first_seen": 1777783086.7213042,
       "posted": "2026-05-03",
@@ -21003,6 +20996,13 @@
       "title": "Sr Manager, IS&T Engineering Program Management",
       "job_id": "200697975-3956",
       "url": "https://jobs.apple.com/en-us/details/200697975-3956/sr-manager-is-t-engineering-program-management?team=SFTWR"
+    },
+    "200697866-0836": {
+      "first_seen": 1796430152.820985,
+      "posted": "2026-12-05",
+      "title": "Software Engineering Manager, Windowing & Foundations, Intelligent System Experience",
+      "job_id": "200697866-0836",
+      "url": "https://jobs.apple.com/en-us/details/200697866-0836/software-engineering-manager-windowing-foundations-intelligent-system-experience?team=SFTWR"
     }
   }
 }
