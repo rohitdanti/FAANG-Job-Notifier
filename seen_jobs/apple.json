@@ -4,41 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200634911-0836": {
-      "first_seen": 1777783086.721309,
-      "posted": "2026-05-03",
-      "title": "Compute SRE",
-      "job_id": "200634911-0836",
-      "url": "https://jobs.apple.com/en-us/details/200634911-0836/compute-sre?team=SFTWR"
-    },
-    "200646848-0836": {
-      "first_seen": 1777783086.7213097,
-      "posted": "2026-05-03",
-      "title": "Sr. Machine Learning Solutions Engineer",
-      "job_id": "200646848-0836",
-      "url": "https://jobs.apple.com/en-us/details/200646848-0836/sr-machine-learning-solutions-engineer?team=SFTWR"
-    },
-    "200660997-3760": {
-      "first_seen": 1777783086.7213113,
-      "posted": "2026-05-03",
-      "title": "iOS Software Development Engineer, Proactive - On-Device",
-      "job_id": "200660997-3760",
-      "url": "https://jobs.apple.com/en-us/details/200660997-3760/ios-software-development-engineer-proactive-on-device?team=SFTWR"
-    },
-    "200642872-1902": {
-      "first_seen": 1777783086.721313,
-      "posted": "2026-05-03",
-      "title": "Remote Site Services Data Center Manager, Infrastructure Services",
-      "job_id": "200642872-1902",
-      "url": "https://jobs.apple.com/en-us/details/200642872-1902/remote-site-services-data-center-manager-infrastructure-services?team=SFTWR"
-    },
-    "200660977-3337": {
-      "first_seen": 1777783086.7213137,
-      "posted": "2026-05-03",
-      "title": "Staff Machine Learning Engineer, Search & Knowledge Platform",
-      "job_id": "200660977-3337",
-      "url": "https://jobs.apple.com/en-us/details/200660977-3337/staff-machine-learning-engineer-search-knowledge-platform?team=SFTWR"
-    },
     "200660835-0836": {
       "first_seen": 1777783086.7213147,
       "posted": "2026-05-03",
@@ -21003,6 +20968,41 @@
       "title": "Systems Software Engineer, Vision Products Team",
       "job_id": "200698017-3956",
       "url": "https://jobs.apple.com/en-us/details/200698017-3956/systems-software-engineer-vision-products-team?team=SFTWR"
+    },
+    "200692732-0157": {
+      "first_seen": 1796665897.5029578,
+      "posted": "2026-12-07",
+      "title": "Software Development Engineer (Test), Retail & Marcom Engineering",
+      "job_id": "200692732-0157",
+      "url": "https://jobs.apple.com/en-us/details/200692732-0157/software-development-engineer-test-retail-marcom-engineering?team=SFTWR"
+    },
+    "200698207-0670": {
+      "first_seen": 1796665897.5029645,
+      "posted": "2026-12-07",
+      "title": "Software Applications Engineer - User Interface iOS",
+      "job_id": "200698207-0670",
+      "url": "https://jobs.apple.com/en-us/details/200698207-0670/software-applications-engineer-user-interface-ios?team=SFTWR"
+    },
+    "200698207-0836": {
+      "first_seen": 1796665897.502967,
+      "posted": "2026-12-07",
+      "title": "Software Applications Engineer - User Interface iOS",
+      "job_id": "200698207-0836",
+      "url": "https://jobs.apple.com/en-us/details/200698207-0836/software-applications-engineer-user-interface-ios?team=SFTWR"
+    },
+    "200698207-3543": {
+      "first_seen": 1796665897.5029683,
+      "posted": "2026-12-07",
+      "title": "Software Applications Engineer - User Interface iOS",
+      "job_id": "200698207-3543",
+      "url": "https://jobs.apple.com/en-us/details/200698207-3543/software-applications-engineer-user-interface-ios?team=SFTWR"
+    },
+    "200698207-3337": {
+      "first_seen": 1796665897.5029702,
+      "posted": "2026-12-07",
+      "title": "Software Applications Engineer - User Interface iOS",
+      "job_id": "200698207-3337",
+      "url": "https://jobs.apple.com/en-us/details/200698207-3337/software-applications-engineer-user-interface-ios?team=SFTWR"
     }
   }
 }
