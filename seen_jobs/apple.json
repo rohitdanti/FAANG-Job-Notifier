@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200659669-3337": {
-      "first_seen": 1777783086.7213225,
-      "posted": "2026-05-03",
-      "title": "Engineering Program Coordinator",
-      "job_id": "200659669-3337",
-      "url": "https://jobs.apple.com/en-us/details/200659669-3337/engineering-program-coordinator?team=SFTWR"
-    },
     "200659668-0836": {
       "first_seen": 1777783086.7213266,
       "posted": "2026-05-03",
@@ -21003,6 +20996,13 @@
       "title": "OS Performance Engineer",
       "job_id": "200697241-0836",
       "url": "https://jobs.apple.com/en-us/details/200697241-0836/os-performance-engineer?team=SFTWR"
+    },
+    "200697851-3337": {
+      "first_seen": 1796682122.29319,
+      "posted": "2026-12-07",
+      "title": "Senior Software Engineer: Agentic Triage and Tooling",
+      "job_id": "200697851-3337",
+      "url": "https://jobs.apple.com/en-us/details/200697851-3337/senior-software-engineer-agentic-triage-and-tooling?team=SFTWR"
     }
   }
 }
