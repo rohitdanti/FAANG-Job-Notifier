@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200659678-0836": {
-      "first_seen": 1777783086.7213204,
-      "posted": "2026-05-03",
-      "title": "Software Development Engineer -Systems",
-      "job_id": "200659678-0836",
-      "url": "https://jobs.apple.com/en-us/details/200659678-0836/software-development-engineer-systems?team=SFTWR"
-    },
     "200659674-3543": {
       "first_seen": 1777783086.721321,
       "posted": "2026-05-03",
@@ -21003,6 +20996,13 @@
       "title": "Specialist, Emergency Services - Sensing & Connectivity",
       "job_id": "200677975-0836",
       "url": "https://jobs.apple.com/en-us/details/200677975-0836/specialist-emergency-services-sensing-connectivity?team=SFTWR"
+    },
+    "200695971-0836": {
+      "first_seen": 1796678497.0539808,
+      "posted": "2026-12-07",
+      "title": "Senior UI Software Engineer, Cocoa",
+      "job_id": "200695971-0836",
+      "url": "https://jobs.apple.com/en-us/details/200695971-0836/senior-ui-software-engineer-cocoa?team=SFTWR"
     }
   }
 }
