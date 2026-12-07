@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661236-3337": {
-      "first_seen": 1777907505.4569232,
-      "posted": "2026-05-04",
-      "title": "Senior / Staff ML Engineer",
-      "job_id": "200661236-3337",
-      "url": "https://jobs.apple.com/en-us/details/200661236-3337/senior-staff-ml-engineer?team=SFTWR"
-    },
     "200661202-3543": {
       "first_seen": 1777909913.7185717,
       "posted": "2026-05-04",
@@ -21003,6 +20996,13 @@
       "title": "Software Engineer, Production Systems",
       "job_id": "200698235-3543",
       "url": "https://jobs.apple.com/en-us/details/200698235-3543/software-engineer-production-systems?team=SFTWR"
+    },
+    "200698272-0836": {
+      "first_seen": 1796687500.7840033,
+      "posted": "2026-12-07",
+      "title": "Senior Product Manager, Sales Tooling - Apple Ads",
+      "job_id": "200698272-0836",
+      "url": "https://jobs.apple.com/en-us/details/200698272-0836/senior-product-manager-sales-tooling-apple-ads?team=SFTWR"
     }
   }
 }
