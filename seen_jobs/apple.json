@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200659529-0836": {
-      "first_seen": 1777783086.7213192,
-      "posted": "2026-05-03",
-      "title": "Software Development Engineer",
-      "job_id": "200659529-0836",
-      "url": "https://jobs.apple.com/en-us/details/200659529-0836/software-development-engineer?team=SFTWR"
-    },
     "200659679-3543": {
       "first_seen": 1777783086.7213197,
       "posted": "2026-05-03",
@@ -21003,6 +20996,13 @@
       "title": "AIML - Sr OS Software Engineer, Evaluation",
       "job_id": "200658427-0836",
       "url": "https://jobs.apple.com/en-us/details/200658427-0836/aiml-sr-os-software-engineer-evaluation?team=SFTWR"
+    },
+    "200697513-3401": {
+      "first_seen": 1796674294.7640104,
+      "posted": "2026-12-07",
+      "title": "Senior Software Engineer (Full Stack), G&A Solutions Engineering",
+      "job_id": "200697513-3401",
+      "url": "https://jobs.apple.com/en-us/details/200697513-3401/senior-software-engineer-full-stack-g-a-solutions-engineering?team=SFTWR"
     }
   }
 }
