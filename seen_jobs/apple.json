@@ -4,27 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200659745-3543": {
-      "first_seen": 1777783086.7213163,
-      "posted": "2026-05-03",
-      "title": "Configuration/Release Engineer",
-      "job_id": "200659745-3543",
-      "url": "https://jobs.apple.com/en-us/details/200659745-3543/configuration-release-engineer?team=SFTWR"
-    },
-    "200660914-0836": {
-      "first_seen": 1777783086.7213168,
-      "posted": "2026-05-03",
-      "title": "Senior Product Manager, Find My",
-      "job_id": "200660914-0836",
-      "url": "https://jobs.apple.com/en-us/details/200660914-0836/senior-product-manager-find-my?team=SFTWR"
-    },
-    "200660570-0836": {
-      "first_seen": 1777783086.7213175,
-      "posted": "2026-05-03",
-      "title": "Engineering Project Manager - AI Features Internationalization, L&RE",
-      "job_id": "200660570-0836",
-      "url": "https://jobs.apple.com/en-us/details/200660570-0836/engineering-project-manager-ai-features-internationalization-l-re?team=SFTWR"
-    },
     "200659550-0836": {
       "first_seen": 1777783086.7213185,
       "posted": "2026-05-03",
@@ -21003,6 +20982,27 @@
       "title": "Partner Success Engineer",
       "job_id": "200698001-0776",
       "url": "https://jobs.apple.com/en-us/details/200698001-0776/partner-success-engineer?team=SFTWR"
+    },
+    "200698212-3956": {
+      "first_seen": 1796672125.9871159,
+      "posted": "2026-12-07",
+      "title": "Wireless System Engineer (Ranging and Sensing)",
+      "job_id": "200698212-3956",
+      "url": "https://jobs.apple.com/en-us/details/200698212-3956/wireless-system-engineer-ranging-and-sensing?team=SFTWR"
+    },
+    "200698222-0836": {
+      "first_seen": 1796672125.9871216,
+      "posted": "2026-12-07",
+      "title": "Senior Machine Learning Engineer - Ads Auction",
+      "job_id": "200698222-0836",
+      "url": "https://jobs.apple.com/en-us/details/200698222-0836/senior-machine-learning-engineer-ads-auction?team=SFTWR"
+    },
+    "200693245-0836": {
+      "first_seen": 1796672125.987124,
+      "posted": "2026-12-07",
+      "title": "Home Energy Software Engineer",
+      "job_id": "200693245-0836",
+      "url": "https://jobs.apple.com/en-us/details/200693245-0836/home-energy-software-engineer?team=SFTWR"
     }
   }
 }
