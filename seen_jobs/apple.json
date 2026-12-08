@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200630763-0836": {
-      "first_seen": 1777944707.0902555,
-      "posted": "2026-05-05",
-      "title": "Senior Software Engineer, System Experience - Personalization",
-      "job_id": "200630763-0836",
-      "url": "https://jobs.apple.com/en-us/details/200630763-0836/senior-software-engineer-system-experience-personalization?team=SFTWR"
-    },
     "200619867-0836": {
       "first_seen": 1777986104.1020813,
       "posted": "2026-05-05",
@@ -21003,6 +20996,13 @@
       "title": "Sr. Machine Learning Engineer - Apple News",
       "job_id": "200698352-0836",
       "url": "https://jobs.apple.com/en-us/details/200698352-0836/sr-machine-learning-engineer-apple-news?team=SFTWR"
+    },
+    "200698556-3956": {
+      "first_seen": 1796767329.9684331,
+      "posted": "2026-12-08",
+      "title": "Engineering Program Manager, Retail Technology",
+      "job_id": "200698556-3956",
+      "url": "https://jobs.apple.com/en-us/details/200698556-3956/engineering-program-manager-retail-technology?team=SFTWR"
     }
   }
 }
