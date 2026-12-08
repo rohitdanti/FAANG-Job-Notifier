@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661202-3543": {
-      "first_seen": 1777909913.7185717,
-      "posted": "2026-05-04",
-      "title": "Wi-Fi Software Development Engineer - Test, Wireless Technologies & Ecosystems",
-      "job_id": "200661202-3543",
-      "url": "https://jobs.apple.com/en-us/details/200661202-3543/wi-fi-software-development-engineer-test-wireless-technologies-ecosystems?team=SFTWR"
-    },
     "200653277-3337": {
       "first_seen": 1777910502.307346,
       "posted": "2026-05-04",
@@ -21003,6 +20996,13 @@
       "title": "Senior Product Manager, Sales Tooling - Apple Ads",
       "job_id": "200698272-0836",
       "url": "https://jobs.apple.com/en-us/details/200698272-0836/senior-product-manager-sales-tooling-apple-ads?team=SFTWR"
+    },
+    "200694595-3543": {
+      "first_seen": 1796688129.455273,
+      "posted": "2026-12-08",
+      "title": "Wireless Bluetooth Software Engineer, Wireless Technologies & Ecosystems",
+      "job_id": "200694595-3543",
+      "url": "https://jobs.apple.com/en-us/details/200694595-3543/wireless-bluetooth-software-engineer-wireless-technologies-ecosystems?team=SFTWR"
     }
   }
 }
