@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200619867-2459": {
-      "first_seen": 1777986104.1020865,
-      "posted": "2026-05-05",
-      "title": "ML Engineer - Experimentation, Portal",
-      "job_id": "200619867-2459",
-      "url": "https://jobs.apple.com/en-us/details/200619867-2459/ml-engineer-experimentation-portal?team=SFTWR"
-    },
     "200661470-0836": {
       "first_seen": 1777986104.1020892,
       "posted": "2026-05-05",
@@ -21003,6 +20996,13 @@
       "title": "Tools and Automation Engineer, Vision Products Software",
       "job_id": "200698286-3337",
       "url": "https://jobs.apple.com/en-us/details/200698286-3337/tools-and-automation-engineer-vision-products-software?team=SFTWR"
+    },
+    "200698042-3337": {
+      "first_seen": 1796772096.6970966,
+      "posted": "2026-12-08",
+      "title": "Senior Security Engineer",
+      "job_id": "200698042-3337",
+      "url": "https://jobs.apple.com/en-us/details/200698042-3337/senior-security-engineer?team=SFTWR"
     }
   }
 }
