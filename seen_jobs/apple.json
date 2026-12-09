@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661021-3956": {
-      "first_seen": 1778003121.034751,
-      "posted": "2026-05-05",
-      "title": "Sr Engineering Manager (Customer Engagement), AI & Data Platforms (AiDP)",
-      "job_id": "200661021-3956",
-      "url": "https://jobs.apple.com/en-us/details/200661021-3956/sr-engineering-manager-customer-engagement-ai-data-platforms-aidp?team=SFTWR"
-    },
     "200660978-3401": {
       "first_seen": 1778003121.0347555,
       "posted": "2026-05-05",
@@ -21003,6 +20996,13 @@
       "title": "Senior Manager, Evaluation and Test Automation, Services Special Projects",
       "job_id": "200694947-0836",
       "url": "https://jobs.apple.com/en-us/details/200694947-0836/senior-manager-evaluation-and-test-automation-services-special-projects?team=SFTWR"
+    },
+    "200698824-0836": {
+      "first_seen": 1796845339.5110412,
+      "posted": "2026-12-09",
+      "title": "Technical Product Manager, eCommerce",
+      "job_id": "200698824-0836",
+      "url": "https://jobs.apple.com/en-us/details/200698824-0836/technical-product-manager-ecommerce?team=SFTWR"
     }
   }
 }
