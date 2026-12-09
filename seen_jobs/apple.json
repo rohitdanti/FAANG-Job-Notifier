@@ -4,27 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661604-3543": {
-      "first_seen": 1777997640.4789343,
-      "posted": "2026-05-05",
-      "title": "Manager, OS Build Train Management & Integration",
-      "job_id": "200661604-3543",
-      "url": "https://jobs.apple.com/en-us/details/200661604-3543/manager-os-build-train-management-integration?team=SFTWR"
-    },
-    "200661300-3956": {
-      "first_seen": 1778000569.661245,
-      "posted": "2026-05-05",
-      "title": "Engineering Program Manager, Customer Systems Platform Services",
-      "job_id": "200661300-3956",
-      "url": "https://jobs.apple.com/en-us/details/200661300-3956/engineering-program-manager-customer-systems-platform-services?team=SFTWR"
-    },
-    "200661503-2459": {
-      "first_seen": 1778001290.9120433,
-      "posted": "2026-05-05",
-      "title": "Sr. Software Engineering Manager, Apple Ads",
-      "job_id": "200661503-2459",
-      "url": "https://jobs.apple.com/en-us/details/200661503-2459/sr-software-engineering-manager-apple-ads?team=SFTWR"
-    },
     "200661021-3956": {
       "first_seen": 1778003121.034751,
       "posted": "2026-05-05",
@@ -21003,6 +20982,27 @@
       "title": "Embedded Software Engineer - Thermal Management",
       "job_id": "200698588-3543",
       "url": "https://jobs.apple.com/en-us/details/200698588-3543/embedded-software-engineer-thermal-management?team=SFTWR"
+    },
+    "200698188-0157": {
+      "first_seen": 1796840544.361237,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer, Apple Ads",
+      "job_id": "200698188-0157",
+      "url": "https://jobs.apple.com/en-us/details/200698188-0157/senior-software-engineer-apple-ads?team=SFTWR"
+    },
+    "200698188-0836": {
+      "first_seen": 1796840544.361242,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer, Apple Ads",
+      "job_id": "200698188-0836",
+      "url": "https://jobs.apple.com/en-us/details/200698188-0836/senior-software-engineer-apple-ads?team=SFTWR"
+    },
+    "200694947-0836": {
+      "first_seen": 1796840544.361244,
+      "posted": "2026-12-09",
+      "title": "Senior Manager, Evaluation and Test Automation, Services Special Projects",
+      "job_id": "200694947-0836",
+      "url": "https://jobs.apple.com/en-us/details/200694947-0836/senior-manager-evaluation-and-test-automation-services-special-projects?team=SFTWR"
     }
   }
 }
