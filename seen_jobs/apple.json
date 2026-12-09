@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661470-0836": {
-      "first_seen": 1777986104.1020892,
-      "posted": "2026-05-05",
-      "title": "Software Integration Engineer, Siri",
-      "job_id": "200661470-0836",
-      "url": "https://jobs.apple.com/en-us/details/200661470-0836/software-integration-engineer-siri?team=SFTWR"
-    },
     "200661581-0836": {
       "first_seen": 1777987307.1967685,
       "posted": "2026-05-05",
@@ -21003,6 +20996,13 @@
       "title": "Senior Security Engineer",
       "job_id": "200698042-3337",
       "url": "https://jobs.apple.com/en-us/details/200698042-3337/senior-security-engineer?team=SFTWR"
+    },
+    "200698642-3956": {
+      "first_seen": 1796775151.8219826,
+      "posted": "2026-12-09",
+      "title": "iOS Software Engineer, Health Research",
+      "job_id": "200698642-3956",
+      "url": "https://jobs.apple.com/en-us/details/200698642-3956/ios-software-engineer-health-research?team=SFTWR"
     }
   }
 }
