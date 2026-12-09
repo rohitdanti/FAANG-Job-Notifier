@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661417-1435": {
-      "first_seen": 1778005309.573748,
-      "posted": "2026-05-05",
-      "title": "Partner Compliance Manager - Wallets, Payment, and Commerce",
-      "job_id": "200661417-1435",
-      "url": "https://jobs.apple.com/en-us/details/200661417-1435/partner-compliance-manager-wallets-payment-and-commerce?team=SFTWR"
-    },
     "200661417-0836": {
       "first_seen": 1778005309.5737507,
       "posted": "2026-05-05",
@@ -21003,6 +20996,13 @@
       "title": "CIBO GenAI Planning and Strategy Senior Manager",
       "job_id": "200698832-0836",
       "url": "https://jobs.apple.com/en-us/details/200698832-0836/cibo-genai-planning-and-strategy-senior-manager?team=SFTWR"
+    },
+    "200698868-0836": {
+      "first_seen": 1796854298.921614,
+      "posted": "2026-12-09",
+      "title": "iOS Software Engineer Voice Input/Dictation, Siri Dictation",
+      "job_id": "200698868-0836",
+      "url": "https://jobs.apple.com/en-us/details/200698868-0836/ios-software-engineer-voice-input-dictation-siri-dictation?team=SFTWR"
     }
   }
 }
