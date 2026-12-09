@@ -4,20 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661492": {
-      "first_seen": 1778004705.0767436,
-      "posted": "2026-05-05",
-      "title": "Software Engineer - Cloud Infrastructure, Golang",
-      "job_id": "200661492",
-      "url": "https://jobs.apple.com/en-us/details/200661492/software-engineer-cloud-infrastructure-golang?team=SFTWR"
-    },
-    "200661417-0157": {
-      "first_seen": 1778005309.5737426,
-      "posted": "2026-05-05",
-      "title": "Partner Compliance Manager - Wallets, Payment, and Commerce",
-      "job_id": "200661417-0157",
-      "url": "https://jobs.apple.com/en-us/details/200661417-0157/partner-compliance-manager-wallets-payment-and-commerce?team=SFTWR"
-    },
     "200661417-1435": {
       "first_seen": 1778005309.573748,
       "posted": "2026-05-05",
@@ -21003,6 +20989,20 @@
       "title": "Engineering Program Manager - Graphics and Compute Acceleration",
       "job_id": "200698834-0836",
       "url": "https://jobs.apple.com/en-us/details/200698834-0836/engineering-program-manager-graphics-and-compute-acceleration?team=SFTWR"
+    },
+    "200694539-0836": {
+      "first_seen": 1796852504.107645,
+      "posted": "2026-12-09",
+      "title": "Senior Security Software Engineer - Secure Transports",
+      "job_id": "200694539-0836",
+      "url": "https://jobs.apple.com/en-us/details/200694539-0836/senior-security-software-engineer-secure-transports?team=SFTWR"
+    },
+    "200698832-0836": {
+      "first_seen": 1796852504.1076493,
+      "posted": "2026-12-09",
+      "title": "CIBO GenAI Planning and Strategy Senior Manager",
+      "job_id": "200698832-0836",
+      "url": "https://jobs.apple.com/en-us/details/200698832-0836/cibo-genai-planning-and-strategy-senior-manager?team=SFTWR"
     }
   }
 }
