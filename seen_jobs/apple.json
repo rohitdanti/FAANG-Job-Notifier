@@ -4,20 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661417-0836": {
-      "first_seen": 1778005309.5737507,
-      "posted": "2026-05-05",
-      "title": "Partner Compliance Manager - Wallets, Payment, and Commerce",
-      "job_id": "200661417-0836",
-      "url": "https://jobs.apple.com/en-us/details/200661417-0836/partner-compliance-manager-wallets-payment-and-commerce?team=SFTWR"
-    },
-    "200661224-0836": {
-      "first_seen": 1778007721.527712,
-      "posted": "2026-05-05",
-      "title": "Language Experience Engineer, Apple Services Engineering",
-      "job_id": "200661224-0836",
-      "url": "https://jobs.apple.com/en-us/details/200661224-0836/language-experience-engineer-apple-services-engineering?team=SFTWR"
-    },
     "200651360-3956": {
       "first_seen": 1778008315.6938462,
       "posted": "2026-05-05",
@@ -21003,6 +20989,20 @@
       "title": "iOS Software Engineer Voice Input/Dictation, Siri Dictation",
       "job_id": "200698868-0836",
       "url": "https://jobs.apple.com/en-us/details/200698868-0836/ios-software-engineer-voice-input-dictation-siri-dictation?team=SFTWR"
+    },
+    "200698858-0836": {
+      "first_seen": 1796857331.325588,
+      "posted": "2026-12-09",
+      "title": "Software QA Engineer- Siri",
+      "job_id": "200698858-0836",
+      "url": "https://jobs.apple.com/en-us/details/200698858-0836/software-qa-engineer-siri?team=SFTWR"
+    },
+    "200698900-0836": {
+      "first_seen": 1796857331.3255923,
+      "posted": "2026-12-09",
+      "title": "Sr Software Engineer, GenAI Platform & Practice",
+      "job_id": "200698900-0836",
+      "url": "https://jobs.apple.com/en-us/details/200698900-0836/sr-software-engineer-genai-platform-practice?team=SFTWR"
     }
   }
 }
