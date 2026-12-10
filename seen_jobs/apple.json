@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200632708-3956": {
-      "first_seen": 1778023896.826624,
-      "posted": "2026-05-05",
-      "title": "Audio Software Engineer, Vision Products Group",
-      "job_id": "200632708-3956",
-      "url": "https://jobs.apple.com/en-us/details/200632708-3956/audio-software-engineer-vision-products-group?team=SFTWR"
-    },
     "200661577-0836": {
       "first_seen": 1778024514.7504563,
       "posted": "2026-05-05",
@@ -21003,6 +20996,13 @@
       "title": "Data Engineer, Apple Ads",
       "job_id": "200698920-0836",
       "url": "https://jobs.apple.com/en-us/details/200698920-0836/data-engineer-apple-ads?team=SFTWR"
+    },
+    "200698817-0836": {
+      "first_seen": 1796921501.2355614,
+      "posted": "2026-12-10",
+      "title": "Senior Software Engineer, Apple Ads",
+      "job_id": "200698817-0836",
+      "url": "https://jobs.apple.com/en-us/details/200698817-0836/senior-software-engineer-apple-ads?team=SFTWR"
     }
   }
 }
