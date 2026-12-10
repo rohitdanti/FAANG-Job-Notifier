@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200642063-0836": {
-      "first_seen": 1778100729.5910282,
-      "posted": "2026-05-06",
-      "title": "ML Data Science Manager, ISE Analytics and User Studies",
-      "job_id": "200642063-0836",
-      "url": "https://jobs.apple.com/en-us/details/200642063-0836/ml-data-science-manager-ise-analytics-and-user-studies?team=SFTWR"
-    },
     "200661975-0836": {
       "first_seen": 1778103694.332631,
       "posted": "2026-05-06",
@@ -21003,6 +20996,13 @@
       "title": "Sr Software Engineer",
       "job_id": "200699096-3337",
       "url": "https://jobs.apple.com/en-us/details/200699096-3337/sr-software-engineer?team=SFTWR"
+    },
+    "200699136-3760": {
+      "first_seen": 1796937101.6858506,
+      "posted": "2026-12-10",
+      "title": "Senior Machine Learning Engineer, Search & Knowledge Platform",
+      "job_id": "200699136-3760",
+      "url": "https://jobs.apple.com/en-us/details/200699136-3760/senior-machine-learning-engineer-search-knowledge-platform?team=SFTWR"
     }
   }
 }
