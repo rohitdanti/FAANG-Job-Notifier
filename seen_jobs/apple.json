@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661975-0836": {
-      "first_seen": 1778103694.332631,
-      "posted": "2026-05-06",
-      "title": "Engineering Program Manager, AI/ML, Apple Services Engineering (ASE)",
-      "job_id": "200661975-0836",
-      "url": "https://jobs.apple.com/en-us/details/200661975-0836/engineering-program-manager-ai-ml-apple-services-engineering-ase?team=SFTWR"
-    },
     "200661601-3543": {
       "first_seen": 1778103694.3326359,
       "posted": "2026-05-06",
@@ -21003,6 +20996,13 @@
       "title": "Senior Machine Learning Engineer, Search & Knowledge Platform",
       "job_id": "200699136-3760",
       "url": "https://jobs.apple.com/en-us/details/200699136-3760/senior-machine-learning-engineer-search-knowledge-platform?team=SFTWR"
+    },
+    "200692704-3337": {
+      "first_seen": 1796943137.5803525,
+      "posted": "2026-12-10",
+      "title": "Senior ML Research Engineer, AI Evaluation Platform",
+      "job_id": "200692704-3337",
+      "url": "https://jobs.apple.com/en-us/details/200692704-3337/senior-ml-research-engineer-ai-evaluation-platform?team=SFTWR"
     }
   }
 }
