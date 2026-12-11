@@ -4,27 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200660856-3337": {
-      "first_seen": 1778180513.5344107,
-      "posted": "2026-05-07",
-      "title": "AI/ML Tools and Automation Engineer",
-      "job_id": "200660856-3337",
-      "url": "https://jobs.apple.com/en-us/details/200660856-3337/ai-ml-tools-and-automation-engineer?team=SFTWR"
-    },
-    "200662206-3577": {
-      "first_seen": 1778182905.0620854,
-      "posted": "2026-05-07",
-      "title": "Senior Software Data Engineer, App Store",
-      "job_id": "200662206-3577",
-      "url": "https://jobs.apple.com/en-us/details/200662206-3577/senior-software-data-engineer-app-store?team=SFTWR"
-    },
-    "200661956-3577": {
-      "first_seen": 1778182905.0620894,
-      "posted": "2026-05-07",
-      "title": "Software Data Engineer, App Store",
-      "job_id": "200661956-3577",
-      "url": "https://jobs.apple.com/en-us/details/200661956-3577/software-data-engineer-app-store?team=SFTWR"
-    },
     "200661261-3956": {
       "first_seen": 1778184097.3243532,
       "posted": "2026-05-07",
@@ -21003,6 +20982,27 @@
       "title": "Software Engineer (AI Solutions Product Manager), GSE LGS Solutions - IS&T",
       "job_id": "200698583-3401",
       "url": "https://jobs.apple.com/en-us/details/200698583-3401/software-engineer-ai-solutions-product-manager-gse-lgs-solutions-is-t?team=SFTWR"
+    },
+    "200698779-0157": {
+      "first_seen": 1797019335.9770281,
+      "posted": "2026-12-11",
+      "title": "Software Engineer: DevOps/Automation Engineer",
+      "job_id": "200698779-0157",
+      "url": "https://jobs.apple.com/en-us/details/200698779-0157/software-engineer-devops-automation-engineer?team=SFTWR"
+    },
+    "200698779-0836": {
+      "first_seen": 1797019335.9770331,
+      "posted": "2026-12-11",
+      "title": "Software Engineer: DevOps/Automation Engineer",
+      "job_id": "200698779-0836",
+      "url": "https://jobs.apple.com/en-us/details/200698779-0836/software-engineer-devops-automation-engineer?team=SFTWR"
+    },
+    "200698779-3543": {
+      "first_seen": 1797019335.9770348,
+      "posted": "2026-12-11",
+      "title": "Software Engineer: DevOps/Automation Engineer",
+      "job_id": "200698779-3543",
+      "url": "https://jobs.apple.com/en-us/details/200698779-3543/software-engineer-devops-automation-engineer?team=SFTWR"
     }
   }
 }
