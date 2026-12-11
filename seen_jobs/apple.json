@@ -4,20 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200662172-3956": {
-      "first_seen": 1778184097.3243573,
-      "posted": "2026-05-07",
-      "title": "Multimodal LLMs Research Engineer",
-      "job_id": "200662172-3956",
-      "url": "https://jobs.apple.com/en-us/details/200662172-3956/multimodal-llms-research-engineer?team=SFTWR"
-    },
-    "200662189-0836": {
-      "first_seen": 1778187704.036442,
-      "posted": "2026-05-07",
-      "title": "The Spotlight UI Engineer",
-      "job_id": "200662189-0836",
-      "url": "https://jobs.apple.com/en-us/details/200662189-0836/the-spotlight-ui-engineer?team=SFTWR"
-    },
     "200662212-0670": {
       "first_seen": 1778191298.1499276,
       "posted": "2026-05-07",
@@ -21003,6 +20989,20 @@
       "title": "Software Engineer - Storage Substrate",
       "job_id": "200691280-3577",
       "url": "https://jobs.apple.com/en-us/details/200691280-3577/software-engineer-storage-substrate?team=SFTWR"
+    },
+    "200699352-0836": {
+      "first_seen": 1797030696.9251606,
+      "posted": "2026-12-11",
+      "title": "Software Engineer, Streaming Media Ecosystem Tech",
+      "job_id": "200699352-0836",
+      "url": "https://jobs.apple.com/en-us/details/200699352-0836/software-engineer-streaming-media-ecosystem-tech?team=SFTWR"
+    },
+    "200699346-0836": {
+      "first_seen": 1797030696.9251642,
+      "posted": "2026-12-11",
+      "title": "Kernel Driver Engineer - Graphics, Games, & ML",
+      "job_id": "200699346-0836",
+      "url": "https://jobs.apple.com/en-us/details/200699346-0836/kernel-driver-engineer-graphics-games-ml?team=SFTWR"
     }
   }
 }
