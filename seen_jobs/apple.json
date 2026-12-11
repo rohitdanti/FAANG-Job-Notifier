@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661261-3956": {
-      "first_seen": 1778184097.3243532,
-      "posted": "2026-05-07",
-      "title": "iOS Application Developer - Health Software",
-      "job_id": "200661261-3956",
-      "url": "https://jobs.apple.com/en-us/details/200661261-3956/ios-application-developer-health-software?team=SFTWR"
-    },
     "200662172-3956": {
       "first_seen": 1778184097.3243573,
       "posted": "2026-05-07",
@@ -21003,6 +20996,13 @@
       "title": "Software Engineer: DevOps/Automation Engineer",
       "job_id": "200698779-3543",
       "url": "https://jobs.apple.com/en-us/details/200698779-3543/software-engineer-devops-automation-engineer?team=SFTWR"
+    },
+    "200691280-3577": {
+      "first_seen": 1797030098.536845,
+      "posted": "2026-12-11",
+      "title": "Software Engineer - Storage Substrate",
+      "job_id": "200691280-3577",
+      "url": "https://jobs.apple.com/en-us/details/200691280-3577/software-engineer-storage-substrate?team=SFTWR"
     }
   }
 }
