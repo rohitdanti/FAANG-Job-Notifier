@@ -4,34 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200660421-0836": {
-      "first_seen": 1778194299.6878371,
-      "posted": "2026-05-07",
-      "title": "Secure Systems Engineer - Platform Architecture",
-      "job_id": "200660421-0836",
-      "url": "https://jobs.apple.com/en-us/details/200660421-0836/secure-systems-engineer-platform-architecture?team=SFTWR"
-    },
-    "200660421-3543": {
-      "first_seen": 1778194299.6878386,
-      "posted": "2026-05-07",
-      "title": "Secure Systems Engineer - Platform Architecture",
-      "job_id": "200660421-3543",
-      "url": "https://jobs.apple.com/en-us/details/200660421-3543/secure-systems-engineer-platform-architecture?team=SFTWR"
-    },
-    "200660423-0157": {
-      "first_seen": 1778194299.6878397,
-      "posted": "2026-05-07",
-      "title": "Secure Systems Architect - Platform Architecture",
-      "job_id": "200660423-0157",
-      "url": "https://jobs.apple.com/en-us/details/200660423-0157/secure-systems-architect-platform-architecture?team=SFTWR"
-    },
-    "200660423-0505": {
-      "first_seen": 1778194299.687841,
-      "posted": "2026-05-07",
-      "title": "Secure Systems Architect - Platform Architecture",
-      "job_id": "200660423-0505",
-      "url": "https://jobs.apple.com/en-us/details/200660423-0505/secure-systems-architect-platform-architecture?team=SFTWR"
-    },
     "200660423-0836": {
       "first_seen": 1778194299.687842,
       "posted": "2026-05-07",
@@ -21003,6 +20975,34 @@
       "title": "Apple Arcade Content Acquisition Reprsentative",
       "job_id": "200699170-0836",
       "url": "https://jobs.apple.com/en-us/details/200699170-0836/apple-arcade-content-acquisition-reprsentative?team=SFTWR"
+    },
+    "200699588-0157": {
+      "first_seen": 1797273102.0753665,
+      "posted": "2026-12-14",
+      "title": "CAD Software Engineer, Silicon Design Infrastructure",
+      "job_id": "200699588-0157",
+      "url": "https://jobs.apple.com/en-us/details/200699588-0157/cad-software-engineer-silicon-design-infrastructure?team=SFTWR"
+    },
+    "200699588-0836": {
+      "first_seen": 1797273102.0753713,
+      "posted": "2026-12-14",
+      "title": "CAD Software Engineer, Silicon Design Infrastructure",
+      "job_id": "200699588-0836",
+      "url": "https://jobs.apple.com/en-us/details/200699588-0836/cad-software-engineer-silicon-design-infrastructure?team=SFTWR"
+    },
+    "200699586-0157": {
+      "first_seen": 1797273102.0753734,
+      "posted": "2026-12-14",
+      "title": "CAD Software Engineer, Silicon Design Infrastructure",
+      "job_id": "200699586-0157",
+      "url": "https://jobs.apple.com/en-us/details/200699586-0157/cad-software-engineer-silicon-design-infrastructure?team=SFTWR"
+    },
+    "200699586-0836": {
+      "first_seen": 1797273102.0753746,
+      "posted": "2026-12-14",
+      "title": "CAD Software Engineer, Silicon Design Infrastructure",
+      "job_id": "200699586-0836",
+      "url": "https://jobs.apple.com/en-us/details/200699586-0836/cad-software-engineer-silicon-design-infrastructure?team=SFTWR"
     }
   }
 }
