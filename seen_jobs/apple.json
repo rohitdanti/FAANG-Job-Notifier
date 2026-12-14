@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200660423-3543": {
-      "first_seen": 1778194299.6878428,
-      "posted": "2026-05-07",
-      "title": "Secure Systems Architect - Platform Architecture",
-      "job_id": "200660423-3543",
-      "url": "https://jobs.apple.com/en-us/details/200660423-3543/secure-systems-architect-platform-architecture?team=SFTWR"
-    },
     "200661924-0157": {
       "first_seen": 1778245510.500878,
       "posted": "2026-05-08",
@@ -21003,6 +20996,13 @@
       "title": "Maps Places Operations - Ads Project Manager",
       "job_id": "200699353-0836",
       "url": "https://jobs.apple.com/en-us/details/200699353-0836/maps-places-operations-ads-project-manager?team=SFTWR"
+    },
+    "200699408-3956": {
+      "first_seen": 1797276723.228235,
+      "posted": "2026-12-14",
+      "title": "AR/VR Software Engineer - Capture, Vision Products Software",
+      "job_id": "200699408-3956",
+      "url": "https://jobs.apple.com/en-us/details/200699408-3956/ar-vr-software-engineer-capture-vision-products-software?team=SFTWR"
     }
   }
 }
