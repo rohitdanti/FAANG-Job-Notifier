@@ -4,20 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200645944-3543": {
-      "first_seen": 1778267528.9479647,
-      "posted": "2026-05-08",
-      "title": "Senior Site Reliability Engineer",
-      "job_id": "200645944-3543",
-      "url": "https://jobs.apple.com/en-us/details/200645944-3543/senior-site-reliability-engineer?team=SFTWR"
-    },
-    "200661344-0836": {
-      "first_seen": 1778268716.8446429,
-      "posted": "2026-05-08",
-      "title": "Swift Frontend Engineer, Languages & Runtimes",
-      "job_id": "200661344-0836",
-      "url": "https://jobs.apple.com/en-us/details/200661344-0836/swift-frontend-engineer-languages-runtimes?team=SFTWR"
-    },
     "200662197-0836": {
       "first_seen": 1778273511.2662597,
       "posted": "2026-05-08",
@@ -21003,6 +20989,20 @@
       "title": "Machine Learning Research Engineer, Text Generation",
       "job_id": "200699405-0836",
       "url": "https://jobs.apple.com/en-us/details/200699405-0836/machine-learning-research-engineer-text-generation?team=SFTWR"
+    },
+    "200699392-0157": {
+      "first_seen": 1797290498.2376983,
+      "posted": "2026-12-14",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "200699392-0157",
+      "url": "https://jobs.apple.com/en-us/details/200699392-0157/senior-machine-learning-engineer?team=SFTWR"
+    },
+    "200699392-0836": {
+      "first_seen": 1797290498.2377036,
+      "posted": "2026-12-14",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "200699392-0836",
+      "url": "https://jobs.apple.com/en-us/details/200699392-0836/senior-machine-learning-engineer?team=SFTWR"
     }
   }
 }
