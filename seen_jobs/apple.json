@@ -4,20 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661779-3337": {
-      "first_seen": 1778245510.5008843,
-      "posted": "2026-05-08",
-      "title": "Manager, Machine Learning Infrastructure - SIML",
-      "job_id": "200661779-3337",
-      "url": "https://jobs.apple.com/en-us/details/200661779-3337/manager-machine-learning-infrastructure-siml?team=SFTWR"
-    },
-    "200662258-0836": {
-      "first_seen": 1778245510.5008852,
-      "posted": "2026-05-08",
-      "title": "Sr. Machine Learning Engineer, Siri Speech",
-      "job_id": "200662258-0836",
-      "url": "https://jobs.apple.com/en-us/details/200662258-0836/sr-machine-learning-engineer-siri-speech?team=SFTWR"
-    },
     "200662176-0836": {
       "first_seen": 1778253284.0864077,
       "posted": "2026-05-08",
@@ -21003,6 +20989,20 @@
       "title": "Senior Security Engineer - Security Assurance Scaling",
       "job_id": "200695839-3337",
       "url": "https://jobs.apple.com/en-us/details/200695839-3337/senior-security-engineer-security-assurance-scaling?team=SFTWR"
+    },
+    "200699585-2459": {
+      "first_seen": 1797278506.3604934,
+      "posted": "2026-12-14",
+      "title": "Senior Cloud Traffic Engineer, Apple Pay",
+      "job_id": "200699585-2459",
+      "url": "https://jobs.apple.com/en-us/details/200699585-2459/senior-cloud-traffic-engineer-apple-pay?team=SFTWR"
+    },
+    "200697382-3337": {
+      "first_seen": 1797278506.360499,
+      "posted": "2026-12-14",
+      "title": "Sr. Engineering Program Manager, Security, Apple Services Engineering",
+      "job_id": "200697382-3337",
+      "url": "https://jobs.apple.com/en-us/details/200697382-3337/sr-engineering-program-manager-security-apple-services-engineering?team=SFTWR"
     }
   }
 }
