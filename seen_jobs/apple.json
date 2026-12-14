@@ -4,20 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661924-0157": {
-      "first_seen": 1778245510.500878,
-      "posted": "2026-05-08",
-      "title": "AIML Data Operations - Annotations Production Team Manager",
-      "job_id": "200661924-0157",
-      "url": "https://jobs.apple.com/en-us/details/200661924-0157/aiml-data-operations-annotations-production-team-manager?team=SFTWR"
-    },
-    "200661779-0836": {
-      "first_seen": 1778245510.5008824,
-      "posted": "2026-05-08",
-      "title": "Manager, Machine Learning Infrastructure - SIML",
-      "job_id": "200661779-0836",
-      "url": "https://jobs.apple.com/en-us/details/200661779-0836/manager-machine-learning-infrastructure-siml?team=SFTWR"
-    },
     "200661779-3337": {
       "first_seen": 1778245510.5008843,
       "posted": "2026-05-08",
@@ -21003,6 +20989,20 @@
       "title": "AR/VR Software Engineer - Capture, Vision Products Software",
       "job_id": "200699408-3956",
       "url": "https://jobs.apple.com/en-us/details/200699408-3956/ar-vr-software-engineer-capture-vision-products-software?team=SFTWR"
+    },
+    "200695839-0157": {
+      "first_seen": 1797277935.1188385,
+      "posted": "2026-12-14",
+      "title": "Senior Security Engineer - Security Assurance Scaling",
+      "job_id": "200695839-0157",
+      "url": "https://jobs.apple.com/en-us/details/200695839-0157/senior-security-engineer-security-assurance-scaling?team=SFTWR"
+    },
+    "200695839-3337": {
+      "first_seen": 1797277935.118843,
+      "posted": "2026-12-14",
+      "title": "Senior Security Engineer - Security Assurance Scaling",
+      "job_id": "200695839-3337",
+      "url": "https://jobs.apple.com/en-us/details/200695839-3337/senior-security-engineer-security-assurance-scaling?team=SFTWR"
     }
   }
 }
