@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200662197-0836": {
-      "first_seen": 1778273511.2662597,
-      "posted": "2026-05-08",
-      "title": "Software Engineer in Test, Cocoa",
-      "job_id": "200662197-0836",
-      "url": "https://jobs.apple.com/en-us/details/200662197-0836/software-engineer-in-test-cocoa?team=SFTWR"
-    },
     "200662407-3956": {
       "first_seen": 1778274701.295397,
       "posted": "2026-05-08",
@@ -21003,6 +20996,13 @@
       "title": "Senior Machine Learning Engineer",
       "job_id": "200699392-0836",
       "url": "https://jobs.apple.com/en-us/details/200699392-0836/senior-machine-learning-engineer?team=SFTWR"
+    },
+    "200699664-0836": {
+      "first_seen": 1797293522.8036005,
+      "posted": "2026-12-15",
+      "title": "Software Engineering Manager, ACDI",
+      "job_id": "200699664-0836",
+      "url": "https://jobs.apple.com/en-us/details/200699664-0836/software-engineering-manager-acdi?team=SFTWR"
     }
   }
 }
