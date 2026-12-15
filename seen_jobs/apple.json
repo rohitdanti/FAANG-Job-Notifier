@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200662186-0836": {
-      "first_seen": 1778504502.8121371,
-      "posted": "2026-05-11",
-      "title": "Software Engineering Systems Engineer",
-      "job_id": "200662186-0836",
-      "url": "https://jobs.apple.com/en-us/details/200662186-0836/software-engineering-systems-engineer?team=SFTWR"
-    },
     "200658570-3401": {
       "first_seen": 1778512312.0434933,
       "posted": "2026-05-11",
@@ -21003,6 +20996,13 @@
       "title": "Senior iOS Frameworks Engineer - Services Special Project",
       "job_id": "200699682-0836",
       "url": "https://jobs.apple.com/en-us/details/200699682-0836/senior-ios-frameworks-engineer-services-special-project?team=SFTWR"
+    },
+    "200699751-2459": {
+      "first_seen": 1797350534.3620124,
+      "posted": "2026-12-15",
+      "title": "Revenue Operations Analyst, Apple Ads",
+      "job_id": "200699751-2459",
+      "url": "https://jobs.apple.com/en-us/details/200699751-2459/revenue-operations-analyst-apple-ads?team=SFTWR"
     }
   }
 }
