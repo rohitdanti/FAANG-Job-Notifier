@@ -4,34 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200662382-3337": {
-      "first_seen": 1778532120.9470174,
-      "posted": "2026-05-11",
-      "title": "Software Development Manager, Knowledge Management & Documentation",
-      "job_id": "200662382-3337",
-      "url": "https://jobs.apple.com/en-us/details/200662382-3337/software-development-manager-knowledge-management-documentation?team=SFTWR"
-    },
-    "200661000-3956": {
-      "first_seen": 1778533914.8934033,
-      "posted": "2026-05-11",
-      "title": "Senior Software Engineer (Observability Solutions) - Enterprise Technology Services",
-      "job_id": "200661000-3956",
-      "url": "https://jobs.apple.com/en-us/details/200661000-3956/senior-software-engineer-observability-solutions-enterprise-technology-services?team=SFTWR"
-    },
-    "200643134-0836": {
-      "first_seen": 1778544097.713709,
-      "posted": "2026-05-12",
-      "title": "Sr. Software QA Engineer, Siri Speech",
-      "job_id": "200643134-0836",
-      "url": "https://jobs.apple.com/en-us/details/200643134-0836/sr-software-qa-engineer-siri-speech?team=SFTWR"
-    },
-    "200662770-3337": {
-      "first_seen": 1778548305.5839813,
-      "posted": "2026-05-12",
-      "title": "Senior Software Engineer, Backend",
-      "job_id": "200662770-3337",
-      "url": "https://jobs.apple.com/en-us/details/200662770-3337/senior-software-engineer-backend?team=SFTWR"
-    },
     "200660873-0836": {
       "first_seen": 1778590902.9565825,
       "posted": "2026-05-12",
@@ -21003,6 +20975,34 @@
       "title": "Sr. Software Big Data Engineer - Apple Services Engineering",
       "job_id": "200699666-3337",
       "url": "https://jobs.apple.com/en-us/details/200699666-3337/sr-software-big-data-engineer-apple-services-engineering?team=SFTWR"
+    },
+    "200699714-0836": {
+      "first_seen": 1797365518.6303322,
+      "posted": "2026-12-15",
+      "title": "Darwin Server Software Quality Manager",
+      "job_id": "200699714-0836",
+      "url": "https://jobs.apple.com/en-us/details/200699714-0836/darwin-server-software-quality-manager?team=SFTWR"
+    },
+    "200699700-0157": {
+      "first_seen": 1797365518.6303365,
+      "posted": "2026-12-15",
+      "title": "Embedded Runtimes Quality Engineer, Core OS",
+      "job_id": "200699700-0157",
+      "url": "https://jobs.apple.com/en-us/details/200699700-0157/embedded-runtimes-quality-engineer-core-os?team=SFTWR"
+    },
+    "200699887-3337": {
+      "first_seen": 1797365518.6303382,
+      "posted": "2026-12-15",
+      "title": "Senior Software Engineer, LLM Test Architect \u2014 Private Cloud Compute",
+      "job_id": "200699887-3337",
+      "url": "https://jobs.apple.com/en-us/details/200699887-3337/senior-software-engineer-llm-test-architect-private-cloud-compute?team=SFTWR"
+    },
+    "200699881-3337": {
+      "first_seen": 1797365518.6303391,
+      "posted": "2026-12-15",
+      "title": "Performance Qualification Engineer, PCC Release Engineering",
+      "job_id": "200699881-3337",
+      "url": "https://jobs.apple.com/en-us/details/200699881-3337/performance-qualification-engineer-pcc-release-engineering?team=SFTWR"
     }
   }
 }
