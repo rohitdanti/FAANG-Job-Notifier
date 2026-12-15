@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200658570-3401": {
-      "first_seen": 1778512312.0434933,
-      "posted": "2026-05-11",
-      "title": "Software Engineer Apps Store",
-      "job_id": "200658570-3401",
-      "url": "https://jobs.apple.com/en-us/details/200658570-3401/software-engineer-apps-store?team=SFTWR"
-    },
     "200662563-0836": {
       "first_seen": 1778514111.2619574,
       "posted": "2026-05-11",
@@ -21003,6 +20996,13 @@
       "title": "Revenue Operations Analyst, Apple Ads",
       "job_id": "200699751-2459",
       "url": "https://jobs.apple.com/en-us/details/200699751-2459/revenue-operations-analyst-apple-ads?team=SFTWR"
+    },
+    "200699605-3337": {
+      "first_seen": 1797360097.5371284,
+      "posted": "2026-12-15",
+      "title": "Analytics Quality, Tools & Automation Engineer",
+      "job_id": "200699605-3337",
+      "url": "https://jobs.apple.com/en-us/details/200699605-3337/analytics-quality-tools-automation-engineer?team=SFTWR"
     }
   }
 }
