@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "24894480136873895": {
-      "first_seen": 1775249868.477644,
-      "posted": "",
-      "title": "Product Manager",
-      "job_id": "24894480136873895",
-      "url": "https://www.metacareers.com/profile/job_details/24894480136873895"
-    },
     "2780884748740452": {
       "first_seen": 1775249868.477644,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "ASIC Design Engineer",
       "job_id": "3031316750552440",
       "url": "https://www.metacareers.com/profile/job_details/3031316750552440"
+    },
+    "1505410424873243": {
+      "first_seen": 1797459128.8966305,
+      "posted": "2026-12-16",
+      "title": "Full Stack Engineer (Technical Leadership), Instagram",
+      "job_id": "1505410424873243",
+      "url": "https://www.metacareers.com/profile/job_details/1505410424873243"
     }
   }
 }
