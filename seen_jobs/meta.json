@@ -4,27 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "3365873726885389": {
-      "first_seen": 1775249868.477643,
-      "posted": "",
-      "title": "Electrical Subject Matter Expert",
-      "job_id": "3365873726885389",
-      "url": "https://www.metacareers.com/profile/job_details/3365873726885389"
-    },
-    "727671609895617": {
-      "first_seen": 1775249868.477643,
-      "posted": "",
-      "title": "Software Engineer, Product",
-      "job_id": "727671609895617",
-      "url": "https://www.metacareers.com/profile/job_details/727671609895617"
-    },
-    "872527451573973": {
-      "first_seen": 1775249868.477643,
-      "posted": "",
-      "title": "AI/HPC Systems Performance Engineer",
-      "job_id": "872527451573973",
-      "url": "https://www.metacareers.com/profile/job_details/872527451573973"
-    },
     "24894480136873895": {
       "first_seen": 1775249868.477644,
       "posted": "",
@@ -21003,6 +20982,27 @@
       "title": "Director, Technical Program Management \u2014 Meta Subscriptions & Paid Messaging",
       "job_id": "4300742433556946",
       "url": "https://www.metacareers.com/profile/job_details/4300742433556946"
+    },
+    "2486789151677735": {
+      "first_seen": 1797458523.411807,
+      "posted": "2026-12-16",
+      "title": "Software Engineer, Infrastructure",
+      "job_id": "2486789151677735",
+      "url": "https://www.metacareers.com/profile/job_details/2486789151677735"
+    },
+    "1075389717795087": {
+      "first_seen": 1797458523.4118106,
+      "posted": "2026-12-16",
+      "title": "Software Engineer (Technical Leadership) - Machine Learning",
+      "job_id": "1075389717795087",
+      "url": "https://www.metacareers.com/profile/job_details/1075389717795087"
+    },
+    "3031316750552440": {
+      "first_seen": 1797458523.4118114,
+      "posted": "2026-12-16",
+      "title": "ASIC Design Engineer",
+      "job_id": "3031316750552440",
+      "url": "https://www.metacareers.com/profile/job_details/3031316750552440"
     }
   }
 }
