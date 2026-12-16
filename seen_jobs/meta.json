@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "677160418622314": {
-      "first_seen": 1775249868.477646,
-      "posted": "",
-      "title": "Software Engineer, Infrastructure",
-      "job_id": "677160418622314",
-      "url": "https://www.metacareers.com/profile/job_details/677160418622314"
-    },
     "7868993783158276": {
       "first_seen": 1775249868.477646,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "ASIC Engineer, Performance Architecture and Modeling (University Grad)",
       "job_id": "1182958034123806",
       "url": "https://www.metacareers.com/profile/job_details/1182958034123806"
+    },
+    "1070147800777577": {
+      "first_seen": 1797462720.917336,
+      "posted": "2026-12-16",
+      "title": "Data Scientist, Product Analytics",
+      "job_id": "1070147800777577",
+      "url": "https://www.metacareers.com/profile/job_details/1070147800777577"
     }
   }
 }
