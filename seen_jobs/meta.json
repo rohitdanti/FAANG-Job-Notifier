@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "7868993783158276": {
-      "first_seen": 1775249868.477646,
-      "posted": "",
-      "title": "Production Engineering",
-      "job_id": "7868993783158276",
-      "url": "https://www.metacareers.com/profile/job_details/7868993783158276"
-    },
     "1264309702567478": {
       "first_seen": 1775249868.477646,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "Data Scientist, Product Analytics",
       "job_id": "1070147800777577",
       "url": "https://www.metacareers.com/profile/job_details/1070147800777577"
+    },
+    "1156010767045524": {
+      "first_seen": 1797463332.8660135,
+      "posted": "2026-12-16",
+      "title": "Global Logistics and Fulfillment Program Manager",
+      "job_id": "1156010767045524",
+      "url": "https://www.metacareers.com/profile/job_details/1156010767045524"
     }
   }
 }
