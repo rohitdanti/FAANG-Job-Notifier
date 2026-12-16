@@ -4,20 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "2780884748740452": {
-      "first_seen": 1775249868.477644,
-      "posted": "",
-      "title": "Research Engineer, Language",
-      "job_id": "2780884748740452",
-      "url": "https://www.metacareers.com/profile/job_details/2780884748740452"
-    },
-    "25583224734667384": {
-      "first_seen": 1775249868.477644,
-      "posted": "",
-      "title": "Director, Robotics Partnerships \u2013 Meta Robotics Studio",
-      "job_id": "25583224734667384",
-      "url": "https://www.metacareers.com/profile/job_details/25583224734667384"
-    },
     "998357492128826": {
       "first_seen": 1775249868.4776452,
       "posted": "",
@@ -21003,6 +20989,20 @@
       "title": "Full Stack Engineer (Technical Leadership), Instagram",
       "job_id": "1505410424873243",
       "url": "https://www.metacareers.com/profile/job_details/1505410424873243"
+    },
+    "9657291271065759": {
+      "first_seen": 1797459739.5012808,
+      "posted": "2026-12-16",
+      "title": "Software Engineer, Product",
+      "job_id": "9657291271065759",
+      "url": "https://www.metacareers.com/profile/job_details/9657291271065759"
+    },
+    "1709646870834088": {
+      "first_seen": 1797459739.5012834,
+      "posted": "2026-12-16",
+      "title": "Software Engineering Manager, Model Space Optimization, Ads AI Infra",
+      "job_id": "1709646870834088",
+      "url": "https://www.metacareers.com/profile/job_details/1709646870834088"
     }
   }
 }
