@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200662761-2459": {
-      "first_seen": 1778618507.1102247,
-      "posted": "2026-05-12",
-      "title": "iOS Engineer - Wallet",
-      "job_id": "200662761-2459",
-      "url": "https://jobs.apple.com/en-us/details/200662761-2459/ios-engineer-wallet?team=SFTWR"
-    },
     "200662757-0836": {
       "first_seen": 1778618507.1102269,
       "posted": "2026-05-12",
@@ -21003,6 +20996,13 @@
       "title": "Security Enablement SRE Manager, ASE Data Services",
       "job_id": "200700045-3337",
       "url": "https://jobs.apple.com/en-us/details/200700045-3337/security-enablement-sre-manager-ase-data-services?team=SFTWR"
+    },
+    "200699996-3956": {
+      "first_seen": 1797451330.9795885,
+      "posted": "2026-12-16",
+      "title": "Engineering Program Manager, Retail and Marcom Engineering",
+      "job_id": "200699996-3956",
+      "url": "https://jobs.apple.com/en-us/details/200699996-3956/engineering-program-manager-retail-and-marcom-engineering?team=SFTWR"
     }
   }
 }
