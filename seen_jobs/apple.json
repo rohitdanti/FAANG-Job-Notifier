@@ -4,20 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200662651-3337": {
-      "first_seen": 1778596383.9949572,
-      "posted": "2026-05-12",
-      "title": "Site Reliability Engineer - Apple Services Engineering (ASE) / iCloud",
-      "job_id": "200662651-3337",
-      "url": "https://jobs.apple.com/en-us/details/200662651-3337/site-reliability-engineer-apple-services-engineering-ase-icloud?team=SFTWR"
-    },
-    "200662011-3543": {
-      "first_seen": 1778601754.1242912,
-      "posted": "2026-05-12",
-      "title": "Bluetooth Software Performance Lead Engineer, Wireless Technologies & Ecosystems",
-      "job_id": "200662011-3543",
-      "url": "https://jobs.apple.com/en-us/details/200662011-3543/bluetooth-software-performance-lead-engineer-wireless-technologies-ecosystems?team=SFTWR"
-    },
     "200662871-0836": {
       "first_seen": 1778608914.318398,
       "posted": "2026-05-12",
@@ -21003,6 +20989,20 @@
       "title": "Product Manager - Auction",
       "job_id": "200699962-2459",
       "url": "https://jobs.apple.com/en-us/details/200699962-2459/product-manager-auction?team=SFTWR"
+    },
+    "200699942-3956": {
+      "first_seen": 1797387718.6750681,
+      "posted": "2026-12-16",
+      "title": "Modem System Test Engineer - Wireless Technologies and Ecosystems",
+      "job_id": "200699942-3956",
+      "url": "https://jobs.apple.com/en-us/details/200699942-3956/modem-system-test-engineer-wireless-technologies-and-ecosystems?team=SFTWR"
+    },
+    "200699862-0836": {
+      "first_seen": 1797387718.6750727,
+      "posted": "2026-12-16",
+      "title": "SDET Wi-Fi Engineering - Wireless Technologies & Ecosystems",
+      "job_id": "200699862-0836",
+      "url": "https://jobs.apple.com/en-us/details/200699862-0836/sdet-wi-fi-engineering-wireless-technologies-ecosystems?team=SFTWR"
     }
   }
 }
