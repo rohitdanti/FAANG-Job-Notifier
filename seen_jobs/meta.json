@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "704019139159184": {
-      "first_seen": 1775249868.477651,
-      "posted": "",
-      "title": "Software Engineer (Leadership) - Infrastructure",
-      "job_id": "704019139159184",
-      "url": "https://www.metacareers.com/profile/job_details/704019139159184"
-    },
     "4043567932553615": {
       "first_seen": 1775249868.477652,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "Product Designer, Human Interface",
       "job_id": "1900083204337493",
       "url": "https://www.metacareers.com/profile/job_details/1900083204337493"
+    },
+    "967336483024875": {
+      "first_seen": 1797551521.153781,
+      "posted": "2026-12-17",
+      "title": "Full Stack Engineer, Central Growth",
+      "job_id": "967336483024875",
+      "url": "https://www.metacareers.com/profile/job_details/967336483024875"
     }
   }
 }
