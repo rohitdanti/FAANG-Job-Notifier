@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "3414246448833665": {
-      "first_seen": 1775249868.47765,
-      "posted": "",
-      "title": "Software Engineer, Systems ML",
-      "job_id": "3414246448833665",
-      "url": "https://www.metacareers.com/profile/job_details/3414246448833665"
-    },
     "1227172779364335": {
       "first_seen": 1775249868.47765,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "Security Engineering Manager, Integrity Investigations",
       "job_id": "1038155848681240",
       "url": "https://www.metacareers.com/profile/job_details/1038155848681240"
+    },
+    "2703179156789065": {
+      "first_seen": 1797535946.703836,
+      "posted": "2026-12-17",
+      "title": "Director, Data Center Facility Operations Business Strategy & Planning",
+      "job_id": "2703179156789065",
+      "url": "https://www.metacareers.com/profile/job_details/2703179156789065"
     }
   }
 }
