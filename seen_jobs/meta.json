@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "1420853345578936": {
-      "first_seen": 1775249868.477651,
-      "posted": "",
-      "title": "Product Manager",
-      "job_id": "1420853345578936",
-      "url": "https://www.metacareers.com/profile/job_details/1420853345578936"
-    },
     "704019139159184": {
       "first_seen": 1775249868.477651,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "Project Manager, Product Data Operations - MSL",
       "job_id": "1848021223006437",
       "url": "https://www.metacareers.com/profile/job_details/1848021223006437"
+    },
+    "1900083204337493": {
+      "first_seen": 1797544326.2504423,
+      "posted": "2026-12-17",
+      "title": "Product Designer, Human Interface",
+      "job_id": "1900083204337493",
+      "url": "https://www.metacareers.com/profile/job_details/1900083204337493"
     }
   }
 }
