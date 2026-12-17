@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "1346103053957748": {
-      "first_seen": 1775249868.477651,
-      "posted": "",
-      "title": "Commercial Sourcing Manager - Cloud",
-      "job_id": "1346103053957748",
-      "url": "https://www.metacareers.com/profile/job_details/1346103053957748"
-    },
     "556388847084173": {
       "first_seen": 1775249868.477651,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "AI Research Scientist - FAIR Multilingual Audio",
       "job_id": "2115329859097811",
       "url": "https://www.metacareers.com/profile/job_details/2115329859097811"
+    },
+    "7868993783158276": {
+      "first_seen": 1797537728.761746,
+      "posted": "2026-12-17",
+      "title": "Production Engineering",
+      "job_id": "7868993783158276",
+      "url": "https://www.metacareers.com/profile/job_details/7868993783158276"
     }
   }
 }
