@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "1833406347371013": {
-      "first_seen": 1775249868.4776478,
-      "posted": "",
-      "title": "Silicon Validation Engineer, Reality Labs",
-      "job_id": "1833406347371013",
-      "url": "https://www.metacareers.com/profile/job_details/1833406347371013"
-    },
     "1601762550830951": {
       "first_seen": 1775249868.4776478,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "Technical Program Manager",
       "job_id": "1296230207698571",
       "url": "https://www.metacareers.com/profile/job_details/1296230207698571"
+    },
+    "1568520751782493": {
+      "first_seen": 1797469322.9892244,
+      "posted": "2026-12-17",
+      "title": "Security Engineer, Integrity investigations- Red Team",
+      "job_id": "1568520751782493",
+      "url": "https://www.metacareers.com/profile/job_details/1568520751782493"
     }
   }
 }
