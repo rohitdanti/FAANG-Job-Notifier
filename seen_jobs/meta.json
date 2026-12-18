@@ -4,20 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "3068587003348843": {
-      "first_seen": 1775249868.477659,
-      "posted": "",
-      "title": "AI Research Scientist, Robotics",
-      "job_id": "3068587003348843",
-      "url": "https://www.metacareers.com/profile/job_details/3068587003348843"
-    },
-    "1060575989215299": {
-      "first_seen": 1775249868.477659,
-      "posted": "",
-      "title": "AI Research Scientist - Machine Learning for Behavioral AI",
-      "job_id": "1060575989215299",
-      "url": "https://www.metacareers.com/profile/job_details/1060575989215299"
-    },
     "25825301410467037": {
       "first_seen": 1775249868.477659,
       "posted": "",
@@ -21003,6 +20989,20 @@
       "title": "ASIC Engineer, Design Verification",
       "job_id": "2983607128688068",
       "url": "https://www.metacareers.com/profile/job_details/2983607128688068"
+    },
+    "1670868001495706": {
+      "first_seen": 1797636717.0897138,
+      "posted": "2026-12-18",
+      "title": "Hardware Engineer",
+      "job_id": "1670868001495706",
+      "url": "https://www.metacareers.com/profile/job_details/1670868001495706"
+    },
+    "1943285187038342": {
+      "first_seen": 1797636717.0897174,
+      "posted": "2026-12-18",
+      "title": "Public Policy Director, Security",
+      "job_id": "1943285187038342",
+      "url": "https://www.metacareers.com/profile/job_details/1943285187038342"
     }
   }
 }
