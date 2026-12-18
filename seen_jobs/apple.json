@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200663088-3956": {
-      "first_seen": 1778696218.9894538,
-      "posted": "2026-05-13",
-      "title": "Software Development Engineer in Test, Retail and Marcom Engineering",
-      "job_id": "200663088-3956",
-      "url": "https://jobs.apple.com/en-us/details/200663088-3956/software-development-engineer-in-test-retail-and-marcom-engineering?team=SFTWR"
-    },
     "200663112-0836": {
       "first_seen": 1778697123.8333356,
       "posted": "2026-05-13",
@@ -21003,6 +20996,13 @@
       "title": "Platform Supply Planner, Cloud Infrastructure Business Operations",
       "job_id": "200701363-3337",
       "url": "https://jobs.apple.com/en-us/details/200701363-3337/platform-supply-planner-cloud-infrastructure-business-operations?team=SFTWR"
+    },
+    "200700043-3956": {
+      "first_seen": 1797553940.4208298,
+      "posted": "2026-12-18",
+      "title": "Software Development Engineer Test - Customer Systems",
+      "job_id": "200700043-3956",
+      "url": "https://jobs.apple.com/en-us/details/200700043-3956/software-development-engineer-test-customer-systems?team=SFTWR"
     }
   }
 }
