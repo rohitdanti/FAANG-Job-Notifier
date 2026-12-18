@@ -4,34 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200663072-0836": {
-      "first_seen": 1778689920.5479531,
-      "posted": "2026-05-13",
-      "title": "Software Engineer, watchOS Widgets & Live Activities - Watch Software",
-      "job_id": "200663072-0836",
-      "url": "https://jobs.apple.com/en-us/details/200663072-0836/software-engineer-watchos-widgets-live-activities-watch-software?team=SFTWR"
-    },
-    "200662663-3543": {
-      "first_seen": 1778692958.1426704,
-      "posted": "2026-05-13",
-      "title": "Health Software - iOS Engineer",
-      "job_id": "200662663-3543",
-      "url": "https://jobs.apple.com/en-us/details/200662663-3543/health-software-ios-engineer?team=SFTWR"
-    },
-    "200662663-3956": {
-      "first_seen": 1778692958.142675,
-      "posted": "2026-05-13",
-      "title": "Health Software - iOS Engineer",
-      "job_id": "200662663-3956",
-      "url": "https://jobs.apple.com/en-us/details/200662663-3956/health-software-ios-engineer?team=SFTWR"
-    },
-    "200663090-3956": {
-      "first_seen": 1778696218.9894469,
-      "posted": "2026-05-13",
-      "title": "Software Engineer (Quality), Retail and Marcom Engineering",
-      "job_id": "200663090-3956",
-      "url": "https://jobs.apple.com/en-us/details/200663090-3956/software-engineer-quality-retail-and-marcom-engineering?team=SFTWR"
-    },
     "200663088-3956": {
       "first_seen": 1778696218.9894538,
       "posted": "2026-05-13",
@@ -21003,6 +20975,34 @@
       "title": "Senior Site Reliability Engineer",
       "job_id": "200701019-3337",
       "url": "https://jobs.apple.com/en-us/details/200701019-3337/senior-site-reliability-engineer?team=SFTWR"
+    },
+    "200701342-0157": {
+      "first_seen": 1797552696.4324782,
+      "posted": "2026-12-18",
+      "title": "Platform Supply Planner, Cloud Infrastructure Business Operations",
+      "job_id": "200701342-0157",
+      "url": "https://jobs.apple.com/en-us/details/200701342-0157/platform-supply-planner-cloud-infrastructure-business-operations?team=SFTWR"
+    },
+    "200701342-3577": {
+      "first_seen": 1797552696.432484,
+      "posted": "2026-12-18",
+      "title": "Platform Supply Planner, Cloud Infrastructure Business Operations",
+      "job_id": "200701342-3577",
+      "url": "https://jobs.apple.com/en-us/details/200701342-3577/platform-supply-planner-cloud-infrastructure-business-operations?team=SFTWR"
+    },
+    "200701363-0157": {
+      "first_seen": 1797552696.4324858,
+      "posted": "2026-12-18",
+      "title": "Platform Supply Planner, Cloud Infrastructure Business Operations",
+      "job_id": "200701363-0157",
+      "url": "https://jobs.apple.com/en-us/details/200701363-0157/platform-supply-planner-cloud-infrastructure-business-operations?team=SFTWR"
+    },
+    "200701363-3337": {
+      "first_seen": 1797552696.4324875,
+      "posted": "2026-12-18",
+      "title": "Platform Supply Planner, Cloud Infrastructure Business Operations",
+      "job_id": "200701363-3337",
+      "url": "https://jobs.apple.com/en-us/details/200701363-3337/platform-supply-planner-cloud-infrastructure-business-operations?team=SFTWR"
     }
   }
 }
