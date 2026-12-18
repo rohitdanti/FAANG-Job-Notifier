@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "435020605866341": {
-      "first_seen": 1775249868.477657,
-      "posted": "",
-      "title": "Data Scientist, Product Analytics",
-      "job_id": "435020605866341",
-      "url": "https://www.metacareers.com/profile/job_details/435020605866341"
-    },
     "2993590890827815": {
       "first_seen": 1775249868.477657,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "Revenue Data and Governance Manager",
       "job_id": "1972071223955803",
       "url": "https://www.metacareers.com/profile/job_details/1972071223955803"
+    },
+    "1482829803819229": {
+      "first_seen": 1797628343.23784,
+      "posted": "2026-12-18",
+      "title": "Revenue Governance Manager",
+      "job_id": "1482829803819229",
+      "url": "https://www.metacareers.com/profile/job_details/1482829803819229"
     }
   }
 }
