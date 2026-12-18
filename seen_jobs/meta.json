@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "2940269159502936": {
-      "first_seen": 1775249868.477655,
-      "posted": "",
-      "title": "Research Engineer, MRS AI",
-      "job_id": "2940269159502936",
-      "url": "https://www.metacareers.com/profile/job_details/2940269159502936"
-    },
     "691715269835265": {
       "first_seen": 1775249868.4776561,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "Data Science Manager, Product",
       "job_id": "1419329117926909",
       "url": "https://www.metacareers.com/profile/job_details/1419329117926909"
+    },
+    "1238249364564427": {
+      "first_seen": 1797623547.3351724,
+      "posted": "2026-12-18",
+      "title": "Product Manager",
+      "job_id": "1238249364564427",
+      "url": "https://www.metacareers.com/profile/job_details/1238249364564427"
     }
   }
 }
