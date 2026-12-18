@@ -4,20 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200663087-1435": {
-      "first_seen": 1778700098.2310271,
-      "posted": "2026-05-13",
-      "title": "Senior Software Engineer - Distributed Systems",
-      "job_id": "200663087-1435",
-      "url": "https://jobs.apple.com/en-us/details/200663087-1435/senior-software-engineer-distributed-systems?team=SFTWR"
-    },
-    "200663160-3956": {
-      "first_seen": 1778704903.6970186,
-      "posted": "2026-05-13",
-      "title": "Technical Project Manager, Enterprise Technology Services",
-      "job_id": "200663160-3956",
-      "url": "https://jobs.apple.com/en-us/details/200663160-3956/technical-project-manager-enterprise-technology-services?team=SFTWR"
-    },
     "200662016-3956": {
       "first_seen": 1778708507.2560904,
       "posted": "2026-05-13",
@@ -21003,6 +20989,20 @@
       "title": "Manager, Engineering Project Management - SAP Global Systems",
       "job_id": "200700033-3401",
       "url": "https://jobs.apple.com/en-us/details/200700033-3401/manager-engineering-project-management-sap-global-systems?team=SFTWR"
+    },
+    "200701690-0836": {
+      "first_seen": 1797616901.4653509,
+      "posted": "2026-12-18",
+      "title": "Senior Architect - Apple Ads",
+      "job_id": "200701690-0836",
+      "url": "https://jobs.apple.com/en-us/details/200701690-0836/senior-architect-apple-ads?team=SFTWR"
+    },
+    "200701690-2459": {
+      "first_seen": 1797616901.465356,
+      "posted": "2026-12-18",
+      "title": "Senior Architect - Apple Ads",
+      "job_id": "200701690-2459",
+      "url": "https://jobs.apple.com/en-us/details/200701690-2459/senior-architect-apple-ads?team=SFTWR"
     }
   }
 }
