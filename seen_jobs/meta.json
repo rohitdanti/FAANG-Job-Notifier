@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "2154143301727752": {
-      "first_seen": 1775249868.477658,
-      "posted": "",
-      "title": "Software Engineer, Android",
-      "job_id": "2154143301727752",
-      "url": "https://www.metacareers.com/profile/job_details/2154143301727752"
-    },
     "34138980215746375": {
       "first_seen": 1775249868.477658,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "Software Engineer, Systems ML - AI Compilers",
       "job_id": "2112263732733825",
       "url": "https://www.metacareers.com/profile/job_details/2112263732733825"
+    },
+    "1692282032594409": {
+      "first_seen": 1797633147.4969425,
+      "posted": "2026-12-18",
+      "title": "Product Designer - Muse Charm and Human Interface",
+      "job_id": "1692282032594409",
+      "url": "https://www.metacareers.com/profile/job_details/1692282032594409"
     }
   }
 }
