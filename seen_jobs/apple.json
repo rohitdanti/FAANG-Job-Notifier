@@ -4,20 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200662016-3956": {
-      "first_seen": 1778708507.2560904,
-      "posted": "2026-05-13",
-      "title": "Site Reliability Engineer, Enterprise Technology Services",
-      "job_id": "200662016-3956",
-      "url": "https://jobs.apple.com/en-us/details/200662016-3956/site-reliability-engineer-enterprise-technology-services?team=SFTWR"
-    },
-    "200661895-3543": {
-      "first_seen": 1778710909.936208,
-      "posted": "2026-05-13",
-      "title": "Media Intelligence Systems & Performance Software Engineer",
-      "job_id": "200661895-3543",
-      "url": "https://jobs.apple.com/en-us/details/200661895-3543/media-intelligence-systems-performance-software-engineer?team=SFTWR"
-    },
     "200662900-3121": {
       "first_seen": 1778717498.1013675,
       "posted": "2026-05-14",
@@ -21003,6 +20989,20 @@
       "title": "Senior Architect - Apple Ads",
       "job_id": "200701690-2459",
       "url": "https://jobs.apple.com/en-us/details/200701690-2459/senior-architect-apple-ads?team=SFTWR"
+    },
+    "200701702-0836": {
+      "first_seen": 1797622294.1690314,
+      "posted": "2026-12-18",
+      "title": "Head of Strategy - Apple Pay Financial Products & Growth Programs",
+      "job_id": "200701702-0836",
+      "url": "https://jobs.apple.com/en-us/details/200701702-0836/head-of-strategy-apple-pay-financial-products-growth-programs?team=SFTWR"
+    },
+    "200701739-0670": {
+      "first_seen": 1797622294.1690376,
+      "posted": "2026-12-18",
+      "title": "Localization Producer - Apple Music",
+      "job_id": "200701739-0670",
+      "url": "https://jobs.apple.com/en-us/details/200701739-0670/localization-producer-apple-music?team=SFTWR"
     }
   }
 }
