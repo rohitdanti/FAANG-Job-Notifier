@@ -4,27 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200663197-3543": {
-      "first_seen": 1778771497.8044996,
-      "posted": "2026-05-14",
-      "title": "Backend Software Engineer, Creativity Apps",
-      "job_id": "200663197-3543",
-      "url": "https://jobs.apple.com/en-us/details/200663197-3543/backend-software-engineer-creativity-apps?team=SFTWR"
-    },
-    "200663223-0836": {
-      "first_seen": 1778773906.5084753,
-      "posted": "2026-05-14",
-      "title": "Program Manager, Apple Health",
-      "job_id": "200663223-0836",
-      "url": "https://jobs.apple.com/en-us/details/200663223-0836/program-manager-apple-health?team=SFTWR"
-    },
-    "200663204-0157": {
-      "first_seen": 1778780506.9223955,
-      "posted": "2026-05-14",
-      "title": "Senior ML Infrastructure SRE",
-      "job_id": "200663204-0157",
-      "url": "https://jobs.apple.com/en-us/details/200663204-0157/senior-ml-infrastructure-sre?team=SFTWR"
-    },
     "200663137-3956": {
       "first_seen": 1778781730.3855972,
       "posted": "2026-05-14",
@@ -21003,6 +20982,27 @@
       "title": "Senior iOS Engineer, Creator Studio",
       "job_id": "200701812-3543",
       "url": "https://jobs.apple.com/en-us/details/200701812-3543/senior-ios-engineer-creator-studio?team=SFTWR"
+    },
+    "200701729-0836": {
+      "first_seen": 1797640902.1102293,
+      "posted": "2026-12-19",
+      "title": "Sr. Manager, Product Management, Apple Cash",
+      "job_id": "200701729-0836",
+      "url": "https://jobs.apple.com/en-us/details/200701729-0836/sr-manager-product-management-apple-cash?team=SFTWR"
+    },
+    "200701729-2459": {
+      "first_seen": 1797640902.1102364,
+      "posted": "2026-12-19",
+      "title": "Sr. Manager, Product Management, Apple Cash",
+      "job_id": "200701729-2459",
+      "url": "https://jobs.apple.com/en-us/details/200701729-2459/sr-manager-product-management-apple-cash?team=SFTWR"
+    },
+    "200701906-0836": {
+      "first_seen": 1797640902.1102388,
+      "posted": "2026-12-19",
+      "title": "Software Engineer, Distributed Build Systems - PA&T",
+      "job_id": "200701906-0836",
+      "url": "https://jobs.apple.com/en-us/details/200701906-0836/software-engineer-distributed-build-systems-pa-t?team=SFTWR"
     }
   }
 }
