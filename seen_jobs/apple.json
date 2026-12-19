@@ -4,55 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200662972-3956": {
-      "first_seen": 1778718234.516957,
-      "posted": "2026-05-14",
-      "title": "Modem Software Power Engineer, Wireless Technologies & Ecosystems",
-      "job_id": "200662972-3956",
-      "url": "https://jobs.apple.com/en-us/details/200662972-3956/modem-software-power-engineer-wireless-technologies-ecosystems?team=SFTWR"
-    },
-    "200663195-0157": {
-      "first_seen": 1778719299.2167425,
-      "posted": "2026-05-14",
-      "title": "Software Engineer (Enablon), G&A Solutions Engineering (GSE)",
-      "job_id": "200663195-0157",
-      "url": "https://jobs.apple.com/en-us/details/200663195-0157/software-engineer-enablon-g-a-solutions-engineering-gse?team=SFTWR"
-    },
-    "200662979-0157": {
-      "first_seen": 1778720501.6838746,
-      "posted": "2026-05-14",
-      "title": "Embedded Software Engineer",
-      "job_id": "200662979-0157",
-      "url": "https://jobs.apple.com/en-us/details/200662979-0157/embedded-software-engineer?team=SFTWR"
-    },
-    "200663092-3543": {
-      "first_seen": 1778721103.1692634,
-      "posted": "2026-05-14",
-      "title": "Systems Software Engineer",
-      "job_id": "200663092-3543",
-      "url": "https://jobs.apple.com/en-us/details/200663092-3543/systems-software-engineer?team=SFTWR"
-    },
-    "200636333-1902": {
-      "first_seen": 1778726511.2986221,
-      "posted": "2026-05-14",
-      "title": "Engineering Program Manager, Data Center Operations",
-      "job_id": "200636333-1902",
-      "url": "https://jobs.apple.com/en-us/details/200636333-1902/engineering-program-manager-data-center-operations?team=SFTWR"
-    },
-    "200663082-0836": {
-      "first_seen": 1778763719.7723289,
-      "posted": "2026-05-14",
-      "title": "Multimodal Generative Modeling Engineer",
-      "job_id": "200663082-0836",
-      "url": "https://jobs.apple.com/en-us/details/200663082-0836/multimodal-generative-modeling-engineer?team=SFTWR"
-    },
-    "200663082-3543": {
-      "first_seen": 1778763719.7723553,
-      "posted": "2026-05-14",
-      "title": "Multimodal Generative Modeling Engineer",
-      "job_id": "200663082-3543",
-      "url": "https://jobs.apple.com/en-us/details/200663082-3543/multimodal-generative-modeling-engineer?team=SFTWR"
-    },
     "200663246-3543": {
       "first_seen": 1778763719.7723577,
       "posted": "2026-05-14",
@@ -21003,6 +20954,55 @@
       "title": "Core Compute Engineering Manager - Apple Cloud and Data Intelligence",
       "job_id": "200701831-0836",
       "url": "https://jobs.apple.com/en-us/details/200701831-0836/core-compute-engineering-manager-apple-cloud-and-data-intelligence?team=SFTWR"
+    },
+    "200701823-0157": {
+      "first_seen": 1797639730.6656103,
+      "posted": "2026-12-19",
+      "title": "Sr. Software Engineer, Shared Frameworks - Creator Studio",
+      "job_id": "200701823-0157",
+      "url": "https://jobs.apple.com/en-us/details/200701823-0157/sr-software-engineer-shared-frameworks-creator-studio?team=SFTWR"
+    },
+    "200701823-1435": {
+      "first_seen": 1797639730.6656156,
+      "posted": "2026-12-19",
+      "title": "Sr. Software Engineer, Shared Frameworks - Creator Studio",
+      "job_id": "200701823-1435",
+      "url": "https://jobs.apple.com/en-us/details/200701823-1435/sr-software-engineer-shared-frameworks-creator-studio?team=SFTWR"
+    },
+    "200701823-0836": {
+      "first_seen": 1797639730.665618,
+      "posted": "2026-12-19",
+      "title": "Sr. Software Engineer, Shared Frameworks - Creator Studio",
+      "job_id": "200701823-0836",
+      "url": "https://jobs.apple.com/en-us/details/200701823-0836/sr-software-engineer-shared-frameworks-creator-studio?team=SFTWR"
+    },
+    "200701823-3543": {
+      "first_seen": 1797639730.6656191,
+      "posted": "2026-12-19",
+      "title": "Sr. Software Engineer, Shared Frameworks - Creator Studio",
+      "job_id": "200701823-3543",
+      "url": "https://jobs.apple.com/en-us/details/200701823-3543/sr-software-engineer-shared-frameworks-creator-studio?team=SFTWR"
+    },
+    "200701823-3673": {
+      "first_seen": 1797639730.6656199,
+      "posted": "2026-12-19",
+      "title": "Sr. Software Engineer, Shared Frameworks - Creator Studio",
+      "job_id": "200701823-3673",
+      "url": "https://jobs.apple.com/en-us/details/200701823-3673/sr-software-engineer-shared-frameworks-creator-studio?team=SFTWR"
+    },
+    "200701808-0836": {
+      "first_seen": 1797639730.6656208,
+      "posted": "2026-12-19",
+      "title": "Sr. Analytics Data Instrumentation Engineer",
+      "job_id": "200701808-0836",
+      "url": "https://jobs.apple.com/en-us/details/200701808-0836/sr-analytics-data-instrumentation-engineer?team=SFTWR"
+    },
+    "200701808-3543": {
+      "first_seen": 1797639730.6656218,
+      "posted": "2026-12-19",
+      "title": "Sr. Analytics Data Instrumentation Engineer",
+      "job_id": "200701808-3543",
+      "url": "https://jobs.apple.com/en-us/details/200701808-3543/sr-analytics-data-instrumentation-engineer?team=SFTWR"
     }
   }
 }
