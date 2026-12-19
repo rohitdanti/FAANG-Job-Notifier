@@ -4,27 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200663137-3956": {
-      "first_seen": 1778781730.3855972,
-      "posted": "2026-05-14",
-      "title": "Multimodal LLMs Research Engineer",
-      "job_id": "200663137-3956",
-      "url": "https://jobs.apple.com/en-us/details/200663137-3956/multimodal-llms-research-engineer?team=SFTWR"
-    },
-    "200661974-0836": {
-      "first_seen": 1778782303.9671824,
-      "posted": "2026-05-14",
-      "title": "Software Performance Engineer for Memory, CoreOS",
-      "job_id": "200661974-0836",
-      "url": "https://jobs.apple.com/en-us/details/200661974-0836/software-performance-engineer-for-memory-coreos?team=SFTWR"
-    },
-    "200661515-3543": {
-      "first_seen": 1778782971.9460857,
-      "posted": "2026-05-14",
-      "title": "Core Audio Software Engineer",
-      "job_id": "200661515-3543",
-      "url": "https://jobs.apple.com/en-us/details/200661515-3543/core-audio-software-engineer?team=SFTWR"
-    },
     "200663347-0836": {
       "first_seen": 1778785300.4041147,
       "posted": "2026-05-14",
@@ -21003,6 +20982,27 @@
       "title": "Software Engineer, Distributed Build Systems - PA&T",
       "job_id": "200701906-0836",
       "url": "https://jobs.apple.com/en-us/details/200701906-0836/software-engineer-distributed-build-systems-pa-t?team=SFTWR"
+    },
+    "200701727-0836": {
+      "first_seen": 1797643286.4096043,
+      "posted": "2026-12-19",
+      "title": "Software Development Engineer - iOS for Keyboard",
+      "job_id": "200701727-0836",
+      "url": "https://jobs.apple.com/en-us/details/200701727-0836/software-development-engineer-ios-for-keyboard?team=SFTWR"
+    },
+    "200701763-0836": {
+      "first_seen": 1797643286.4096086,
+      "posted": "2026-12-19",
+      "title": "iOS & macOS Software Engineer, Screen Time",
+      "job_id": "200701763-0836",
+      "url": "https://jobs.apple.com/en-us/details/200701763-0836/ios-macos-software-engineer-screen-time?team=SFTWR"
+    },
+    "200701810-0836": {
+      "first_seen": 1797643286.4096103,
+      "posted": "2026-12-19",
+      "title": "Senior UI Software Engineer, Photos Workflows",
+      "job_id": "200701810-0836",
+      "url": "https://jobs.apple.com/en-us/details/200701810-0836/senior-ui-software-engineer-photos-workflows?team=SFTWR"
     }
   }
 }
