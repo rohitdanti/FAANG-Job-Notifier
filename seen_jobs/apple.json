@@ -4,27 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200663246-3543": {
-      "first_seen": 1778763719.7723577,
-      "posted": "2026-05-14",
-      "title": "Java Server Engineer-ASE",
-      "job_id": "200663246-3543",
-      "url": "https://jobs.apple.com/en-us/details/200663246-3543/java-server-engineer-ase?team=SFTWR"
-    },
-    "200663247-3543": {
-      "first_seen": 1778763719.772359,
-      "posted": "2026-05-14",
-      "title": "Front End SW Engineer - iOS / Web - iCloud",
-      "job_id": "200663247-3543",
-      "url": "https://jobs.apple.com/en-us/details/200663247-3543/front-end-sw-engineer-ios-web-icloud?team=SFTWR"
-    },
-    "200663197-0836": {
-      "first_seen": 1778771497.8044956,
-      "posted": "2026-05-14",
-      "title": "Backend Software Engineer, Creativity Apps",
-      "job_id": "200663197-0836",
-      "url": "https://jobs.apple.com/en-us/details/200663197-0836/backend-software-engineer-creativity-apps?team=SFTWR"
-    },
     "200663197-3543": {
       "first_seen": 1778771497.8044996,
       "posted": "2026-05-14",
@@ -21003,6 +20982,27 @@
       "title": "Sr. Analytics Data Instrumentation Engineer",
       "job_id": "200701808-3543",
       "url": "https://jobs.apple.com/en-us/details/200701808-3543/sr-analytics-data-instrumentation-engineer?team=SFTWR"
+    },
+    "200701812-0157": {
+      "first_seen": 1797640284.5956933,
+      "posted": "2026-12-19",
+      "title": "Senior iOS Engineer, Creator Studio",
+      "job_id": "200701812-0157",
+      "url": "https://jobs.apple.com/en-us/details/200701812-0157/senior-ios-engineer-creator-studio?team=SFTWR"
+    },
+    "200701812-2926": {
+      "first_seen": 1797640284.595698,
+      "posted": "2026-12-19",
+      "title": "Senior iOS Engineer, Creator Studio",
+      "job_id": "200701812-2926",
+      "url": "https://jobs.apple.com/en-us/details/200701812-2926/senior-ios-engineer-creator-studio?team=SFTWR"
+    },
+    "200701812-3543": {
+      "first_seen": 1797640284.5957,
+      "posted": "2026-12-19",
+      "title": "Senior iOS Engineer, Creator Studio",
+      "job_id": "200701812-3543",
+      "url": "https://jobs.apple.com/en-us/details/200701812-3543/senior-ios-engineer-creator-studio?team=SFTWR"
     }
   }
 }
