@@ -4,41 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200663124-0836": {
-      "first_seen": 1778785300.4041193,
-      "posted": "2026-05-14",
-      "title": "Software Engineering Manager \u2013 Apple OS Agentic Infrastructure",
-      "job_id": "200663124-0836",
-      "url": "https://jobs.apple.com/en-us/details/200663124-0836/software-engineering-manager-apple-os-agentic-infrastructure?team=SFTWR"
-    },
-    "200654480-3337": {
-      "first_seen": 1778785300.4041212,
-      "posted": "2026-05-14",
-      "title": "Senior Security Engineer - Red Team",
-      "job_id": "200654480-3337",
-      "url": "https://jobs.apple.com/en-us/details/200654480-3337/senior-security-engineer-red-team?team=SFTWR"
-    },
-    "200663192-0836": {
-      "first_seen": 1778785902.003735,
-      "posted": "2026-05-14",
-      "title": "Software Engineer, Triage Intelligence and Debug Engineering, CoreOS",
-      "job_id": "200663192-0836",
-      "url": "https://jobs.apple.com/en-us/details/200663192-0836/software-engineer-triage-intelligence-and-debug-engineering-coreos?team=SFTWR"
-    },
-    "200663201-0836": {
-      "first_seen": 1778785902.0037396,
-      "posted": "2026-05-14",
-      "title": "Software Engineer, Device Management, CoreOS",
-      "job_id": "200663201-0836",
-      "url": "https://jobs.apple.com/en-us/details/200663201-0836/software-engineer-device-management-coreos?team=SFTWR"
-    },
-    "200663359-3337": {
-      "first_seen": 1778787111.8172886,
-      "posted": "2026-05-14",
-      "title": "Software Development Engineer - Test, Graphics, Games & ML",
-      "job_id": "200663359-3337",
-      "url": "https://jobs.apple.com/en-us/details/200663359-3337/software-development-engineer-test-graphics-games-ml?team=SFTWR"
-    },
     "200661027-3401": {
       "first_seen": 1778791310.3280947,
       "posted": "2026-05-14",
@@ -21003,6 +20968,41 @@
       "title": "Senior Software Engineer, ACDI",
       "job_id": "200701920-0836",
       "url": "https://jobs.apple.com/en-us/details/200701920-0836/senior-software-engineer-acdi?team=SFTWR"
+    },
+    "200701860-0157": {
+      "first_seen": 1797645093.1192255,
+      "posted": "2026-12-19",
+      "title": "Software Engineering Manager, Shared Frameworks - Creator Studio",
+      "job_id": "200701860-0157",
+      "url": "https://jobs.apple.com/en-us/details/200701860-0157/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR"
+    },
+    "200701860-1435": {
+      "first_seen": 1797645093.1192296,
+      "posted": "2026-12-19",
+      "title": "Software Engineering Manager, Shared Frameworks - Creator Studio",
+      "job_id": "200701860-1435",
+      "url": "https://jobs.apple.com/en-us/details/200701860-1435/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR"
+    },
+    "200701860-0836": {
+      "first_seen": 1797645093.119231,
+      "posted": "2026-12-19",
+      "title": "Software Engineering Manager, Shared Frameworks - Creator Studio",
+      "job_id": "200701860-0836",
+      "url": "https://jobs.apple.com/en-us/details/200701860-0836/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR"
+    },
+    "200701860-3543": {
+      "first_seen": 1797645093.1192317,
+      "posted": "2026-12-19",
+      "title": "Software Engineering Manager, Shared Frameworks - Creator Studio",
+      "job_id": "200701860-3543",
+      "url": "https://jobs.apple.com/en-us/details/200701860-3543/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR"
+    },
+    "200701860-3673": {
+      "first_seen": 1797645093.1192331,
+      "posted": "2026-12-19",
+      "title": "Software Engineering Manager, Shared Frameworks - Creator Studio",
+      "job_id": "200701860-3673",
+      "url": "https://jobs.apple.com/en-us/details/200701860-3673/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR"
     }
   }
 }
