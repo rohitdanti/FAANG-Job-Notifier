@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200663398-3956": {
-      "first_seen": 1778794309.052767,
-      "posted": "2026-05-14",
-      "title": "Architect, Perimeter and Network Security, Enterprise Technology Services",
-      "job_id": "200663398-3956",
-      "url": "https://jobs.apple.com/en-us/details/200663398-3956/architect-perimeter-and-network-security-enterprise-technology-services?team=SFTWR"
-    },
     "200633146-3337": {
       "first_seen": 1778799100.5679197,
       "posted": "2026-05-14",
@@ -21003,6 +20996,13 @@
       "title": "Senior Machine Learning Engineer - Ads Relevance & Quality",
       "job_id": "200699604-0836",
       "url": "https://jobs.apple.com/en-us/details/200699604-0836/senior-machine-learning-engineer-ads-relevance-quality?team=SFTWR"
+    },
+    "200702230-0836": {
+      "first_seen": 1797879121.8639452,
+      "posted": "2026-12-21",
+      "title": "Video Apps Performance Test Engineer, Creativity Apps",
+      "job_id": "200702230-0836",
+      "url": "https://jobs.apple.com/en-us/details/200702230-0836/video-apps-performance-test-engineer-creativity-apps?team=SFTWR"
     }
   }
 }
