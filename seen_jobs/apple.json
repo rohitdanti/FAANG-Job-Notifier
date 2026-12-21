@@ -4,20 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200661027-3401": {
-      "first_seen": 1778791310.3280947,
-      "posted": "2026-05-14",
-      "title": "Software Engineer, Accessability",
-      "job_id": "200661027-3401",
-      "url": "https://jobs.apple.com/en-us/details/200661027-3401/software-engineer-accessability?team=SFTWR"
-    },
-    "200663394-3337": {
-      "first_seen": 1778792513.1640186,
-      "posted": "2026-05-14",
-      "title": "Senior iCloud Solutions Engineer, Apple Services Engineering",
-      "job_id": "200663394-3337",
-      "url": "https://jobs.apple.com/en-us/details/200663394-3337/senior-icloud-solutions-engineer-apple-services-engineering?team=SFTWR"
-    },
     "200663398-3956": {
       "first_seen": 1778794309.052767,
       "posted": "2026-05-14",
@@ -21003,6 +20989,20 @@
       "title": "Software Engineering Manager, Shared Frameworks - Creator Studio",
       "job_id": "200701860-3673",
       "url": "https://jobs.apple.com/en-us/details/200701860-3673/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR"
+    },
+    "200699602-0836": {
+      "first_seen": 1797876701.323704,
+      "posted": "2026-12-21",
+      "title": "Staff Machine Learning Engineer - Ads Relevance & Quality",
+      "job_id": "200699602-0836",
+      "url": "https://jobs.apple.com/en-us/details/200699602-0836/staff-machine-learning-engineer-ads-relevance-quality?team=SFTWR"
+    },
+    "200699604-0836": {
+      "first_seen": 1797876701.323709,
+      "posted": "2026-12-21",
+      "title": "Senior Machine Learning Engineer - Ads Relevance & Quality",
+      "job_id": "200699604-0836",
+      "url": "https://jobs.apple.com/en-us/details/200699604-0836/senior-machine-learning-engineer-ads-relevance-quality?team=SFTWR"
     }
   }
 }
