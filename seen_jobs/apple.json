@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200663404-0836": {
-      "first_seen": 1778802707.3181317,
-      "posted": "2026-05-14",
-      "title": "Swift Compiler Engineering Manager, Languages & Runtimes",
-      "job_id": "200663404-0836",
-      "url": "https://jobs.apple.com/en-us/details/200663404-0836/swift-compiler-engineering-manager-languages-runtimes?team=SFTWR"
-    },
     "200663459-0836": {
       "first_seen": 1778810492.5280955,
       "posted": "2026-05-15",
@@ -21003,6 +20996,13 @@
       "title": "Machine Learning Engineer - Sensing & Connectivity",
       "job_id": "200702309-3956",
       "url": "https://jobs.apple.com/en-us/details/200702309-3956/machine-learning-engineer-sensing-connectivity?team=SFTWR"
+    },
+    "200695836-3956": {
+      "first_seen": 1797894698.355566,
+      "posted": "2026-12-21",
+      "title": "Sr Software Engineer (Fullstack Java), eBusiness Services",
+      "job_id": "200695836-3956",
+      "url": "https://jobs.apple.com/en-us/details/200695836-3956/sr-software-engineer-fullstack-java-ebusiness-services?team=SFTWR"
     }
   }
 }
