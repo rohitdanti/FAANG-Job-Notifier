@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "927824296348524": {
-      "first_seen": 1775249868.4776618,
-      "posted": "",
-      "title": "Public Affairs Marketing Manager",
-      "job_id": "927824296348524",
-      "url": "https://www.metacareers.com/profile/job_details/927824296348524"
-    },
     "1364419801304682": {
       "first_seen": 1775249868.4776618,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "MSL Business Operations Lead",
       "job_id": "2401738340560228",
       "url": "https://www.metacareers.com/profile/job_details/2401738340560228"
+    },
+    "1889721088833773": {
+      "first_seen": 1797897122.4785476,
+      "posted": "2026-12-21",
+      "title": "Software Engineer - Spatial Computing",
+      "job_id": "1889721088833773",
+      "url": "https://www.metacareers.com/profile/job_details/1889721088833773"
     }
   }
 }
