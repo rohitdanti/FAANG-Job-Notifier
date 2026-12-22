@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "1643910926782580": {
-      "first_seen": 1775249868.477663,
-      "posted": "",
-      "title": "Global Head of Workplace Strategy and Data",
-      "job_id": "1643910926782580",
-      "url": "https://www.metacareers.com/profile/job_details/1643910926782580"
-    },
     "2355968491495881": {
       "first_seen": 1775249868.477663,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "Treasury Manager",
       "job_id": "1162454883371561",
       "url": "https://www.metacareers.com/profile/job_details/1162454883371561"
+    },
+    "3421177881408026": {
+      "first_seen": 1797957132.8898518,
+      "posted": "2026-12-22",
+      "title": "Software Engineer, Full Stack - Ads Infra and Ranking",
+      "job_id": "3421177881408026",
+      "url": "https://www.metacareers.com/profile/job_details/3421177881408026"
     }
   }
 }
