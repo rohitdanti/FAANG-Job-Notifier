@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "938202728504001": {
-      "first_seen": 1775249868.477665,
-      "posted": "",
-      "title": "Corporate Development Manager",
-      "job_id": "938202728504001",
-      "url": "https://www.metacareers.com/profile/job_details/938202728504001"
-    },
     "4274870836128401": {
       "first_seen": 1775249868.4776661,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "MOFE Deployment",
       "job_id": "1713521230163666",
       "url": "https://www.metacareers.com/profile/job_details/1713521230163666"
+    },
+    "1482028456841875": {
+      "first_seen": 1797969154.7692006,
+      "posted": "2026-12-22",
+      "title": "Global Security Design & Engineering Manager",
+      "job_id": "1482028456841875",
+      "url": "https://www.metacareers.com/profile/job_details/1482028456841875"
     }
   }
 }
