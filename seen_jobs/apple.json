@@ -4,34 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200657296-3956": {
-      "first_seen": 1778884303.5755448,
-      "posted": "2026-05-15",
-      "title": "Senior Software Engineer, Enterprise Technology Services",
-      "job_id": "200657296-3956",
-      "url": "https://jobs.apple.com/en-us/details/200657296-3956/senior-software-engineer-enterprise-technology-services?team=SFTWR"
-    },
-    "200663633-0836": {
-      "first_seen": 1778884303.5755491,
-      "posted": "2026-05-15",
-      "title": "Wi-Fi UI Engineer, Wireless Technologies & Ecosystems",
-      "job_id": "200663633-0836",
-      "url": "https://jobs.apple.com/en-us/details/200663633-0836/wi-fi-ui-engineer-wireless-technologies-ecosystems?team=SFTWR"
-    },
-    "200662668-3543": {
-      "first_seen": 1778887291.6222467,
-      "posted": "2026-05-15",
-      "title": "iOS Frameworks Engineer - HealthKit",
-      "job_id": "200662668-3543",
-      "url": "https://jobs.apple.com/en-us/details/200662668-3543/ios-frameworks-engineer-healthkit?team=SFTWR"
-    },
-    "200662668-3956": {
-      "first_seen": 1778887291.6222553,
-      "posted": "2026-05-15",
-      "title": "iOS Frameworks Engineer - HealthKit",
-      "job_id": "200662668-3956",
-      "url": "https://jobs.apple.com/en-us/details/200662668-3956/ios-frameworks-engineer-healthkit?team=SFTWR"
-    },
     "200663651-3543": {
       "first_seen": 1778889703.5931304,
       "posted": "2026-05-16",
@@ -21003,6 +20975,34 @@
       "title": "Computational Photography/Computer Vision Machine Learning Engineer",
       "job_id": "200702572-3401",
       "url": "https://jobs.apple.com/en-us/details/200702572-3401/computational-photography-computer-vision-machine-learning-engineer?team=SFTWR"
+    },
+    "200702583-3543": {
+      "first_seen": 1797972099.5813222,
+      "posted": "2026-12-22",
+      "title": "Job Title Software Development Engineer in Test - Charging & Inductive Power",
+      "job_id": "200702583-3543",
+      "url": "https://jobs.apple.com/en-us/details/200702583-3543/job-title-software-development-engineer-in-test-charging-inductive-power?team=SFTWR"
+    },
+    "200702580-3543": {
+      "first_seen": 1797972099.581327,
+      "posted": "2026-12-22",
+      "title": "Software Engineer - Device Management & Partners, CoreOS",
+      "job_id": "200702580-3543",
+      "url": "https://jobs.apple.com/en-us/details/200702580-3543/software-engineer-device-management-partners-coreos?team=SFTWR"
+    },
+    "200700248-0836": {
+      "first_seen": 1797972099.5813293,
+      "posted": "2026-12-22",
+      "title": "Software Development Engineer in Test - Energy Technologies",
+      "job_id": "200700248-0836",
+      "url": "https://jobs.apple.com/en-us/details/200700248-0836/software-development-engineer-in-test-energy-technologies?team=SFTWR"
+    },
+    "200702574-0836": {
+      "first_seen": 1797972099.5813305,
+      "posted": "2026-12-22",
+      "title": "Machine Learning Research Engineer, Graphics & Compute Accel",
+      "job_id": "200702574-0836",
+      "url": "https://jobs.apple.com/en-us/details/200702574-0836/machine-learning-research-engineer-graphics-compute-accel?team=SFTWR"
     }
   }
 }
