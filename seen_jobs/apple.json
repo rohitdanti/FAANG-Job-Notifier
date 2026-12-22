@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200663573-3401": {
-      "first_seen": 1778872888.6981108,
-      "posted": "2026-05-15",
-      "title": "Network Framework and Device Connectivity Engineer",
-      "job_id": "200663573-3401",
-      "url": "https://jobs.apple.com/en-us/details/200663573-3401/network-framework-and-device-connectivity-engineer?team=SFTWR"
-    },
     "200657296-3956": {
       "first_seen": 1778884303.5755448,
       "posted": "2026-05-15",
@@ -21003,6 +20996,13 @@
       "title": "Senior Manager, Setup & Settings Configuration Platforms - System Experience",
       "job_id": "200697875-0836",
       "url": "https://jobs.apple.com/en-us/details/200697875-0836/senior-manager-setup-settings-configuration-platforms-system-experience?team=SFTWR"
+    },
+    "200702572-3401": {
+      "first_seen": 1797968730.396573,
+      "posted": "2026-12-22",
+      "title": "Computational Photography/Computer Vision Machine Learning Engineer",
+      "job_id": "200702572-3401",
+      "url": "https://jobs.apple.com/en-us/details/200702572-3401/computational-photography-computer-vision-machine-learning-engineer?team=SFTWR"
     }
   }
 }
