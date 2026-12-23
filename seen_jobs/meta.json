@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "908469695239826": {
-      "first_seen": 1775249868.477668,
-      "posted": "",
-      "title": "Battery Systems Engineer",
-      "job_id": "908469695239826",
-      "url": "https://www.metacareers.com/profile/job_details/908469695239826"
-    },
     "941167088592273": {
       "first_seen": 1775249868.477668,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "MOFE Technical Development",
       "job_id": "1497515718628019",
       "url": "https://www.metacareers.com/profile/job_details/1497515718628019"
+    },
+    "1373697218136616": {
+      "first_seen": 1798056129.0408764,
+      "posted": "2026-12-23",
+      "title": "MOFE Manufacturing Readiness",
+      "job_id": "1373697218136616",
+      "url": "https://www.metacareers.com/profile/job_details/1373697218136616"
     }
   }
 }
