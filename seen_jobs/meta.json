@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "2522821814841715": {
-      "first_seen": 1775249868.477667,
-      "posted": "",
-      "title": "Product Quality Engineer",
-      "job_id": "2522821814841715",
-      "url": "https://www.metacareers.com/profile/job_details/2522821814841715"
-    },
     "1457041469462949": {
       "first_seen": 1775249868.477667,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "Technical Program Manager, eDiscovery Data Science & Engineering (DSE)",
       "job_id": "1478745077202332",
       "url": "https://www.metacareers.com/profile/job_details/1478745077202332"
+    },
+    "1157623203700639": {
+      "first_seen": 1798039040.405065,
+      "posted": "2026-12-23",
+      "title": "Network Engineer, Foundation & Support",
+      "job_id": "1157623203700639",
+      "url": "https://www.metacareers.com/profile/job_details/1157623203700639"
     }
   }
 }
