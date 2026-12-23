@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200655905-0157": {
-      "first_seen": 1779127310.934446,
-      "posted": "2026-05-18",
-      "title": "Software Engineer, G&A Solutions Engineering (GSE)",
-      "job_id": "200655905-0157",
-      "url": "https://jobs.apple.com/en-us/details/200655905-0157/software-engineer-g-a-solutions-engineering-gse?team=SFTWR"
-    },
     "200663898-3337": {
       "first_seen": 1779127916.265781,
       "posted": "2026-05-18",
@@ -21003,6 +20996,13 @@
       "title": "Senior Wireless Standard Engineer - Wireless Technologies & Ecosystems",
       "job_id": "200702839-0836",
       "url": "https://jobs.apple.com/en-us/details/200702839-0836/senior-wireless-standard-engineer-wireless-technologies-ecosystems?team=SFTWR"
+    },
+    "200702527-3956": {
+      "first_seen": 1798066924.1187737,
+      "posted": "2026-12-23",
+      "title": "RealityKit Framework Engineer, Vision Products Software",
+      "job_id": "200702527-3956",
+      "url": "https://jobs.apple.com/en-us/details/200702527-3956/realitykit-framework-engineer-vision-products-software?team=SFTWR"
     }
   }
 }
