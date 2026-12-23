@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "3958761261072228": {
-      "first_seen": 1775249868.4776661,
-      "posted": "",
-      "title": "Product Management, Leader",
-      "job_id": "3958761261072228",
-      "url": "https://www.metacareers.com/profile/job_details/3958761261072228"
-    },
     "2522821814841715": {
       "first_seen": 1775249868.477667,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "Data Center Site Selection Manager - Leasing",
       "job_id": "2371617566946574",
       "url": "https://www.metacareers.com/profile/job_details/2371617566946574"
+    },
+    "1478745077202332": {
+      "first_seen": 1798037127.66027,
+      "posted": "2026-12-23",
+      "title": "Technical Program Manager, eDiscovery Data Science & Engineering (DSE)",
+      "job_id": "1478745077202332",
+      "url": "https://www.metacareers.com/profile/job_details/1478745077202332"
     }
   }
 }
