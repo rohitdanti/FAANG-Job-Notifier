@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200663898-3337": {
-      "first_seen": 1779127916.265781,
-      "posted": "2026-05-18",
-      "title": "Senior Machine Learning Engineer, Apple Services Engineering",
-      "job_id": "200663898-3337",
-      "url": "https://jobs.apple.com/en-us/details/200663898-3337/senior-machine-learning-engineer-apple-services-engineering?team=SFTWR"
-    },
     "200663550-0836": {
       "first_seen": 1779127916.2657857,
       "posted": "2026-05-18",
@@ -21003,6 +20996,13 @@
       "title": "RealityKit Framework Engineer, Vision Products Software",
       "job_id": "200702527-3956",
       "url": "https://jobs.apple.com/en-us/details/200702527-3956/realitykit-framework-engineer-vision-products-software?team=SFTWR"
+    },
+    "200702260-3956": {
+      "first_seen": 1798069308.1486537,
+      "posted": "2026-12-23",
+      "title": "Sr. Software Engineer-Spatial Media Frameworks, Vision Products Software",
+      "job_id": "200702260-3956",
+      "url": "https://jobs.apple.com/en-us/details/200702260-3956/sr-software-engineer-spatial-media-frameworks-vision-products-software?team=SFTWR"
     }
   }
 }
