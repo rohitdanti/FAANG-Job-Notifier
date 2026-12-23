@@ -4,13 +4,6 @@
     "company": "apple"
   },
   "jobs": {
-    "200663616-0365": {
-      "first_seen": 1779124906.6821125,
-      "posted": "2026-05-18",
-      "title": "Tools and Automation Engineer",
-      "job_id": "200663616-0365",
-      "url": "https://jobs.apple.com/en-us/details/200663616-0365/tools-and-automation-engineer?team=SFTWR"
-    },
     "200663616-3956": {
       "first_seen": 1779124906.6821167,
       "posted": "2026-05-18",
@@ -21003,6 +20996,13 @@
       "title": "Senior Data Engineer - Services Special Project",
       "job_id": "200684819-0836",
       "url": "https://jobs.apple.com/en-us/details/200684819-0836/senior-data-engineer-services-special-project?team=SFTWR"
+    },
+    "200671949-1435": {
+      "first_seen": 1797987095.8323774,
+      "posted": "2026-12-23",
+      "title": "WPC Apple Card Data Scientist",
+      "job_id": "200671949-1435",
+      "url": "https://jobs.apple.com/en-us/details/200671949-1435/wpc-apple-card-data-scientist?team=SFTWR"
     }
   }
 }
