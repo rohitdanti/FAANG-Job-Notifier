@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "1966362710596558": {
-      "first_seen": 1775249868.4776692,
-      "posted": "",
-      "title": "Reality Labs Accountant",
-      "job_id": "1966362710596558",
-      "url": "https://www.metacareers.com/profile/job_details/1966362710596558"
-    },
     "2744410602616808": {
       "first_seen": 1775249868.4776692,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "Corporate Accounting Manager",
       "job_id": "1170527559024641",
       "url": "https://www.metacareers.com/profile/job_details/1170527559024641"
+    },
+    "2380577842470820": {
+      "first_seen": 1798134129.606325,
+      "posted": "2026-12-24",
+      "title": "Senior Staff Software Engineer, MTIA AI Accelerator Accuracy & Numerics",
+      "job_id": "2380577842470820",
+      "url": "https://www.metacareers.com/profile/job_details/2380577842470820"
     }
   }
 }
