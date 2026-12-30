@@ -4,13 +4,6 @@
     "company": "meta"
   },
   "jobs": {
-    "2206089106840647": {
-      "first_seen": 1775249868.4776719,
-      "posted": "",
-      "title": "Art Director",
-      "job_id": "2206089106840647",
-      "url": "https://www.metacareers.com/profile/job_details/2206089106840647"
-    },
     "1435963384723269": {
       "first_seen": 1775249868.4776719,
       "posted": "",
@@ -21003,6 +20996,13 @@
       "title": "Data Engineer, Product Analytics",
       "job_id": "3713685685437806",
       "url": "https://www.metacareers.com/profile/job_details/3713685685437806"
+    },
+    "1187958502273564": {
+      "first_seen": 1798635728.0792718,
+      "posted": "2026-12-30",
+      "title": "Software Engineer (Technical Leadership)",
+      "job_id": "1187958502273564",
+      "url": "https://www.metacareers.com/profile/job_details/1187958502273564"
     }
   }
 }
